@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": 1794875500,
+  "updated": 1795915970,
   "addons": [
     {
       "id": "ai",
@@ -21,7 +21,7 @@
       "id": "alertwatch",
       "name": "Alert watch",
       "icon": "siren",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "author": "MaxJC0",
       "desc": "When a host alert opens, Claude looks into it read-only and leaves a fix with undo steps you can run with one tap.",
       "routes": [
