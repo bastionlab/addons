@@ -1,0 +1,4636 @@
+[
+ {
+  "id": "fr1-etre",
+  "lesson": 1,
+  "title": "Être: to be",
+  "summary": "The most important verb: je suis, tu es, il est…",
+  "explain": "**Être** (*to be*) is irregular. Learn it by heart.\n\n| | être | |\n|---|---|---|\n| I | **je suis** | I am |\n| you (informal) | **tu es** | you are |\n| he / she / one | **il / elle / on est** | he / she is |\n| we | **nous sommes** | we are |\n| you (formal / plural) | **vous êtes** | you are |\n| they | **ils / elles sont** | they are |\n\n**Je suis étudiant.** = I am a student. No article is used before a job: **Elle est médecin.**\n\n**Pitfalls**\n- **Tu** is for friends, family and children; **vous** is for strangers, older people and for several people.\n- **je** becomes **j'** before a vowel (**j'ai, j'habite**) but not before **suis**: **je suis**.\n- The final **-s** of **suis, es** and the **-t** of **est** are silent; **sont** ends in a silent **t** too.\n- To say where you are from: **Je suis de Paris** / **Je suis français**.",
+  "examples": [
+   {
+    "t": "Je suis étudiant.",
+    "tr": "",
+    "en": "I am a student."
+   },
+   {
+    "t": "Tu es en retard.",
+    "tr": "",
+    "en": "You are late."
+   },
+   {
+    "t": "Elle est médecin.",
+    "tr": "",
+    "en": "She is a doctor."
+   },
+   {
+    "t": "Nous sommes à la maison.",
+    "tr": "",
+    "en": "We are at home."
+   },
+   {
+    "t": "Ils sont fatigués.",
+    "tr": "",
+    "en": "They are tired."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "q": "＿＿ français. (I am French.)",
+    "options": [
+     "J'est",
+     "Je es",
+     "Je suis",
+     "Je suit"
+    ],
+    "a": 2,
+    "why": "**je suis** = I am."
+   },
+   {
+    "type": "choice",
+    "q": "Vous ＿＿ très gentil.",
+    "options": [
+     "es",
+     "est",
+     "sommes",
+     "êtes"
+    ],
+    "a": 3,
+    "why": "**vous** goes with **êtes**."
+   },
+   {
+    "type": "choice",
+    "q": "Ils ＿＿ à Paris.",
+    "options": [
+     "est",
+     "sont",
+     "sommes",
+     "êtes"
+    ],
+    "a": 1,
+    "why": "**ils** goes with **sont**."
+   },
+   {
+    "type": "fill",
+    "q": "Tu ＿＿ mon ami. (You are my friend.)",
+    "a": [
+     "es"
+    ],
+    "why": "**tu es**."
+   },
+   {
+    "type": "fill",
+    "q": "Nous ＿＿ prêts. (We are ready.)",
+    "a": [
+     "sommes"
+    ],
+    "why": "**nous sommes**."
+   },
+   {
+    "type": "order",
+    "q": "Make: She is a doctor.",
+    "tokens": [
+     "Elle",
+     "est",
+     "médecin"
+    ],
+    "a": [
+     "Elle",
+     "est",
+     "médecin"
+    ],
+    "why": "No article before a job: **est médecin**."
+   }
+  ]
+ },
+ {
+  "id": "fr1-avoir",
+  "lesson": 1,
+  "title": "Avoir: to have",
+  "summary": "J'ai, tu as, il a… and age with avoir.",
+  "explain": "**Avoir** (*to have*) is irregular and just as common as **être**.\n\n| | avoir |\n|---|---|\n| **j'ai** | I have |\n| **tu as** | you have |\n| **il / elle / on a** | he / she has |\n| **nous avons** | we have |\n| **vous avez** | you have |\n| **ils / elles ont** | they have |\n\n**J'ai deux frères.** = I have two brothers.\n\n**Age uses avoir**, not être: **J'ai vingt ans.** = I am twenty (literally \"I have twenty years\").\n\nMany feelings are also said with avoir: **avoir faim** (hungry), **avoir soif** (thirsty), **avoir chaud** (hot), **avoir froid** (cold), **avoir peur** (afraid).\n\n**Pitfalls**\n- **je** + vowel = **j'**: **j'ai**, never *je ai*.\n- Never say *je suis vingt ans*.\n- **Ils ont** (/ɔ̃/) vs **ils sont** (/sɔ̃/): the *s* matters.",
+  "examples": [
+   {
+    "t": "J'ai un chat.",
+    "tr": "",
+    "en": "I have a cat."
+   },
+   {
+    "t": "Tu as faim ?",
+    "tr": "",
+    "en": "Are you hungry?"
+   },
+   {
+    "t": "Elle a vingt ans.",
+    "tr": "",
+    "en": "She is twenty years old."
+   },
+   {
+    "t": "Nous avons une voiture.",
+    "tr": "",
+    "en": "We have a car."
+   },
+   {
+    "t": "Ils ont froid.",
+    "tr": "",
+    "en": "They are cold."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "q": "Elle ＿＿ trente ans. (She is thirty.)",
+    "options": [
+     "ont",
+     "as",
+     "a",
+     "est"
+    ],
+    "a": 2,
+    "why": "Age uses **avoir**: **elle a trente ans**."
+   },
+   {
+    "type": "choice",
+    "q": "＿＿ deux sœurs. (I have two sisters.)",
+    "options": [
+     "Je suis",
+     "J'ai",
+     "Je ai",
+     "Je a"
+    ],
+    "a": 1,
+    "why": "**je** becomes **j'** before **ai**."
+   },
+   {
+    "type": "choice",
+    "q": "Vous ＿＿ raison.",
+    "options": [
+     "ont",
+     "êtes",
+     "avez",
+     "avons"
+    ],
+    "a": 2,
+    "why": "**vous avez**."
+   },
+   {
+    "type": "fill",
+    "q": "Ils ＿＿ faim. (They are hungry.)",
+    "a": [
+     "ont"
+    ],
+    "why": "**ils ont**; hunger is expressed with **avoir**."
+   },
+   {
+    "type": "fill",
+    "q": "Tu ＿＿ un frère ? (Do you have a brother?)",
+    "a": [
+     "as"
+    ],
+    "why": "**tu as**."
+   },
+   {
+    "type": "order",
+    "q": "Make: We have a car.",
+    "tokens": [
+     "Nous",
+     "avons",
+     "une",
+     "voiture"
+    ],
+    "a": [
+     "Nous",
+     "avons",
+     "une",
+     "voiture"
+    ],
+    "why": "**nous avons**."
+   }
+  ]
+ },
+ {
+  "id": "fr1-articles",
+  "lesson": 1,
+  "title": "Gender and articles",
+  "summary": "Every noun is masculine or feminine: le / la / l' and un / une.",
+  "explain": "Every French noun is **masculine** or **feminine**, and the article shows which.\n\n| | masculine | feminine |\n|---|---|---|\n| the | **le** pain | **la** table |\n| a / an | **un** pain | **une** table |\n| the (before a vowel or mute h) | **l'**ami, **l'**homme | **l'**amie, **l'**eau |\n\n- The **gender has to be learned with the noun**: *le livre*, *la fenêtre*. This course writes the article with each word.\n- Many endings help: **-tion, -té, -ure, -ette** are usually feminine; **-ment, -age, -eau** are usually masculine. There are exceptions: *la plage*, *la page* and *l'image (f)* are feminine despite **-age**.\n- People follow their sex: **un ami / une amie**, **un étudiant / une étudiante**.\n\n**Pitfalls**\n- **L'** hides the gender, which is why the dictionary says **l'eau (f)**.\n- Don't use a/an like English: **Elle est médecin** has no article.",
+  "examples": [
+   {
+    "t": "Le livre est sur la table.",
+    "tr": "",
+    "en": "The book is on the table."
+   },
+   {
+    "t": "Un café et une glace, s'il vous plaît.",
+    "tr": "",
+    "en": "A coffee and an ice cream, please."
+   },
+   {
+    "t": "L'eau est froide.",
+    "tr": "",
+    "en": "The water is cold."
+   },
+   {
+    "t": "Voici un ami et une amie.",
+    "tr": "",
+    "en": "Here are a (male) friend and a (female) friend."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "q": "＿＿ fenêtre est ouverte. (The window is open.)",
+    "options": [
+     "Le",
+     "Un",
+     "L'",
+     "La"
+    ],
+    "a": 3,
+    "why": "**fenêtre** is feminine."
+   },
+   {
+    "type": "choice",
+    "q": "J'ai ＿＿ frère. (I have a brother.)",
+    "options": [
+     "la",
+     "un",
+     "le",
+     "une"
+    ],
+    "a": 1,
+    "why": "**frère** is masculine, so **un**."
+   },
+   {
+    "type": "choice",
+    "q": "＿＿ pain est frais. (The bread is fresh.)",
+    "options": [
+     "La",
+     "Une",
+     "Le",
+     "L'"
+    ],
+    "a": 2,
+    "why": "**pain** is masculine."
+   },
+   {
+    "type": "fill",
+    "q": "＿＿ amie de Marie. (The friend of Marie, female.)",
+    "a": [
+     "L'",
+     "l'",
+     "L",
+     "l"
+    ],
+    "why": "**l'** before a vowel."
+   },
+   {
+    "type": "fill",
+    "q": "Je voudrais ＿＿ glace. (I'd like an ice cream.)",
+    "a": [
+     "une"
+    ],
+    "why": "**glace** is feminine."
+   },
+   {
+    "type": "order",
+    "q": "Make: A coffee and an ice cream.",
+    "tokens": [
+     "Un",
+     "café",
+     "et",
+     "une",
+     "glace"
+    ],
+    "a": [
+     "Un",
+     "café",
+     "et",
+     "une",
+     "glace"
+    ],
+    "why": "**un café** (m), **une glace** (f)."
+   }
+  ]
+ },
+ {
+  "id": "fr1-plurals",
+  "lesson": 1,
+  "title": "Plurals",
+  "summary": "Add -s to the noun; les and des replace le / la / un / une.",
+  "explain": "Most nouns add **-s** in the plural, and the **-s is silent**: you only hear it from the article.\n\n| singular | plural |\n|---|---|\n| **le** livre | **les** livres |\n| **la** table | **les** tables |\n| **un** ami | **des** amis |\n| **une** maison | **des** maisons |\n\n- **les** = the (m/f plural); **des** = some / (plural of *un/une*).\n- Nouns ending in **-s, -x, -z** don't change: **le fils / les fils**.\n- **-eau, -eu** add **-x**: **le gâteau / les gâteaux**.\n- **-al** → **-aux**: **le journal / les journaux**.\n- Before a vowel, **les** and **des** link with a *z* sound: **les amis** (lay-zah-MEE).\n\n**Pitfalls**\n- A plural has to be heard in the article: *la table* vs *les tables* sound different only through **la / les**.\n- Adjectives agree too: **des livres intéressants** (see lesson 2).",
+  "examples": [
+   {
+    "t": "Les enfants jouent dans le jardin.",
+    "tr": "",
+    "en": "The children play in the garden."
+   },
+   {
+    "t": "J'ai des amis à Paris.",
+    "tr": "",
+    "en": "I have friends in Paris."
+   },
+   {
+    "t": "Ce sont des gâteaux.",
+    "tr": "",
+    "en": "Those are cakes."
+   },
+   {
+    "t": "Les journaux sont sur la table.",
+    "tr": "",
+    "en": "The newspapers are on the table."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "q": "＿＿ enfants sont ici. (The children are here.)",
+    "options": [
+     "Le",
+     "Un",
+     "La",
+     "Les"
+    ],
+    "a": 3,
+    "why": "**enfants** is plural, so **les**."
+   },
+   {
+    "type": "choice",
+    "q": "Plural of **le gâteau**:",
+    "options": [
+     "des gâteau",
+     "les gâteaux",
+     "les gâteaus",
+     "les gâteau"
+    ],
+    "a": 1,
+    "why": "Nouns in **-eau** take **-x**."
+   },
+   {
+    "type": "choice",
+    "q": "Plural of **un journal**:",
+    "options": [
+     "les journal",
+     "des journals",
+     "un journaux",
+     "des journaux"
+    ],
+    "a": 3,
+    "why": "**-al** becomes **-aux**."
+   },
+   {
+    "type": "fill",
+    "q": "Plural of **la maison**: ＿＿ maisons.",
+    "a": [
+     "les"
+    ],
+    "why": "**les** is the plural of **le / la**."
+   },
+   {
+    "type": "fill",
+    "q": "J'ai ＿＿ amis. (I have some friends.)",
+    "a": [
+     "des"
+    ],
+    "why": "**des** is the plural of **un / une**."
+   },
+   {
+    "type": "order",
+    "q": "Make: The children play.",
+    "tokens": [
+     "Les",
+     "enfants",
+     "jouent"
+    ],
+    "a": [
+     "Les",
+     "enfants",
+     "jouent"
+    ],
+    "why": "**les enfants jouent**."
+   }
+  ]
+ },
+ {
+  "id": "fr2-er-verbs",
+  "lesson": 2,
+  "title": "Regular -er verbs",
+  "summary": "Parler: remove -er, add -e, -es, -e, -ons, -ez, -ent.",
+  "explain": "About 90% of French verbs end in **-er** and follow one pattern. Take the stem (the infinitive minus **-er**) and add the endings.\n\n| | parler (to speak) | endings |\n|---|---|---|\n| je | **parle** | -e |\n| tu | **parles** | -es |\n| il / elle / on | **parle** | -e |\n| nous | **parlons** | -ons |\n| vous | **parlez** | -ez |\n| ils / elles | **parlent** | -ent |\n\n- Singular forms and **ils parlent** all sound the same: only **nous** and **vous** sound different.\n- Before a vowel or mute h, **je** becomes **j'**: **j'aime, j'habite**.\n- Like parler: **aimer, habiter, travailler, manger, regarder, écouter, étudier, jouer**.\n- **manger → nous mangeons** (keeps the soft *g*), **commencer → nous commençons**.\n\n**Pitfalls**\n- **Je parle** has no final **-s**; **tu parles** has one.\n- The verb needs a subject: **il parle**, never just *parle* for \"he speaks\".",
+  "examples": [
+   {
+    "t": "Je parle français.",
+    "tr": "",
+    "en": "I speak French."
+   },
+   {
+    "t": "Tu habites à Lyon ?",
+    "tr": "",
+    "en": "Do you live in Lyon?"
+   },
+   {
+    "t": "Nous mangeons à midi.",
+    "tr": "",
+    "en": "We eat at noon."
+   },
+   {
+    "t": "Ils travaillent beaucoup.",
+    "tr": "",
+    "en": "They work a lot."
+   },
+   {
+    "t": "Vous aimez le café ?",
+    "tr": "",
+    "en": "Do you like coffee?"
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "q": "Je ＿＿ à Paris. (habiter)",
+    "options": [
+     "habitent",
+     "habitons",
+     "habite",
+     "habites"
+    ],
+    "a": 2,
+    "why": "**je** takes **-e**: **j'habite**."
+   },
+   {
+    "type": "choice",
+    "q": "Nous ＿＿ le café. (aimer)",
+    "options": [
+     "aimez",
+     "aime",
+     "aimons",
+     "aiment"
+    ],
+    "a": 2,
+    "why": "**nous** takes **-ons**."
+   },
+   {
+    "type": "choice",
+    "q": "Ils ＿＿ beaucoup. (travailler)",
+    "options": [
+     "travaille",
+     "travaillez",
+     "travailles",
+     "travaillent"
+    ],
+    "a": 3,
+    "why": "**ils** takes **-ent**."
+   },
+   {
+    "type": "fill",
+    "q": "Tu ＿＿ la radio. (écouter)",
+    "a": [
+     "écoutes"
+    ],
+    "why": "**tu** takes **-es**."
+   },
+   {
+    "type": "fill",
+    "q": "Nous ＿＿ à midi. (manger)",
+    "a": [
+     "mangeons"
+    ],
+    "why": "**manger** keeps the **e** before **-ons**: **nous mangeons**."
+   },
+   {
+    "type": "order",
+    "q": "Make: You speak French. (vous)",
+    "tokens": [
+     "Vous",
+     "parlez",
+     "français"
+    ],
+    "a": [
+     "Vous",
+     "parlez",
+     "français"
+    ],
+    "why": "**vous** takes **-ez**."
+   }
+  ]
+ },
+ {
+  "id": "fr2-negation",
+  "lesson": 2,
+  "title": "Negation: ne … pas",
+  "summary": "Wrap the verb: je ne parle pas. Also ne … jamais, ne … rien.",
+  "explain": "To say \"not\", put **ne** before the verb and **pas** after it.\n\n**Je parle anglais.** → **Je ne parle pas anglais.**\n\n- Before a vowel, **ne** becomes **n'**: **Je n'aime pas le thé.**\n- In spoken French the **ne** is often dropped: **Je sais pas**, but write it in full.\n- Other negatives use the same frame:\n  - **ne … jamais** (never): **Je ne mange jamais de viande.**\n  - **ne … rien** (nothing): **Il ne dit rien.**\n  - **ne … plus** (no longer): **Elle ne travaille plus ici.**\n- **un / une / des / du** become **de** after a negation: **J'ai un frère** → **Je n'ai pas de frère** (more in lesson 4).\n\n**Pitfalls**\n- Don't translate \"I don't\" word for word: there is no *faire* here.\n- **ne** goes right before the verb, even with être and avoir: **Je ne suis pas content.**\n- **Ne … pas** is the frame: you cannot leave out **pas**.",
+  "examples": [
+   {
+    "t": "Je ne parle pas allemand.",
+    "tr": "",
+    "en": "I don't speak German."
+   },
+   {
+    "t": "Il n'aime pas le café.",
+    "tr": "",
+    "en": "He doesn't like coffee."
+   },
+   {
+    "t": "Nous ne sommes pas prêts.",
+    "tr": "",
+    "en": "We are not ready."
+   },
+   {
+    "t": "Elle ne mange jamais de viande.",
+    "tr": "",
+    "en": "She never eats meat."
+   },
+   {
+    "t": "Je n'ai pas de frère.",
+    "tr": "",
+    "en": "I don't have a brother."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "q": "Je ＿＿ comprends pas. (I don't understand.)",
+    "options": [
+     "ne",
+     "pas",
+     "non",
+     "n'"
+    ],
+    "a": 0,
+    "why": "**ne** before the verb: **je ne comprends pas**."
+   },
+   {
+    "type": "choice",
+    "q": "Il ＿＿ aime pas le thé.",
+    "options": [
+     "n'",
+     "pas",
+     "ne",
+     "non"
+    ],
+    "a": 0,
+    "why": "**ne** becomes **n'** before a vowel."
+   },
+   {
+    "type": "choice",
+    "q": "Which means «I never eat meat»?",
+    "options": [
+     "Je mange ne jamais de viande.",
+     "Je ne mange jamais de viande.",
+     "Je ne mange pas jamais viande.",
+     "Je jamais ne mange de viande."
+    ],
+    "a": 1,
+    "why": "**ne** before the verb, **jamais** after."
+   },
+   {
+    "type": "fill",
+    "q": "Nous ne sommes ＿＿ prêts. (We are not ready.)",
+    "a": [
+     "pas"
+    ],
+    "why": "**ne … pas** wraps the verb."
+   },
+   {
+    "type": "fill",
+    "q": "Elle ne dit ＿＿. (She says nothing.)",
+    "a": [
+     "rien"
+    ],
+    "why": "**ne … rien** = nothing."
+   },
+   {
+    "type": "order",
+    "q": "Make: I don't speak German.",
+    "tokens": [
+     "Je",
+     "ne",
+     "parle",
+     "pas",
+     "allemand"
+    ],
+    "a": [
+     "Je",
+     "ne",
+     "parle",
+     "pas",
+     "allemand"
+    ],
+    "why": "**ne** + verb + **pas**."
+   }
+  ]
+ },
+ {
+  "id": "fr2-questions",
+  "lesson": 2,
+  "title": "Asking questions",
+  "summary": "Intonation, est-ce que, or inversion.",
+  "explain": "There are three ways to ask a yes/no question.\n\n1. **Intonation** (spoken, the most common): raise your voice at the end. **Tu viens ?**\n2. **Est-ce que** + normal word order: **Est-ce que tu viens ?** (safe and polite)\n3. **Inversion** (formal, written): swap verb and subject and add a hyphen: **Viens-tu ?** / **Parlez-vous anglais ?**\n\nFor information questions, put the question word first:\n\n| word | | example |\n|---|---|---|\n| **où** | where | **Où habitez-vous ?** |\n| **quand** | when | **Quand est-ce que tu pars ?** |\n| **comment** | how | **Comment ça va ?** |\n| **pourquoi** | why | **Pourquoi tu pleures ?** |\n| **combien** | how much | **Combien ça coûte ?** |\n| **qui** | who | **Qui est là ?** |\n| **qu'est-ce que** | what | **Qu'est-ce que tu fais ?** |\n\n**Pitfalls**\n- With inversion, a verb ending in a vowel adds **-t-** with il/elle: **Parle-t-il ?**, **A-t-elle faim ?**\n- **Est-ce que** becomes **est-ce qu'** before a vowel: **Est-ce qu'il vient ?**\n- Answer a negative question with **si** (not *oui*) to say yes: **Tu ne viens pas ? — Si !**",
+  "examples": [
+   {
+    "t": "Tu parles français ?",
+    "tr": "",
+    "en": "Do you speak French?"
+   },
+   {
+    "t": "Est-ce que vous habitez ici ?",
+    "tr": "",
+    "en": "Do you live here?"
+   },
+   {
+    "t": "Parlez-vous anglais ?",
+    "tr": "",
+    "en": "Do you speak English?"
+   },
+   {
+    "t": "Où est la gare ?",
+    "tr": "",
+    "en": "Where is the station?"
+   },
+   {
+    "t": "Pourquoi est-ce que tu pleures ?",
+    "tr": "",
+    "en": "Why are you crying?"
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "q": "Which question is the most formal?",
+    "options": [
+     "Anglais vous parlez ?",
+     "Parlez-vous anglais ?",
+     "Est-ce que vous parlez anglais ?",
+     "Vous parlez anglais ?"
+    ],
+    "a": 1,
+    "why": "Inversion (**verb-subject**) is the formal form."
+   },
+   {
+    "type": "choice",
+    "q": "＿＿ est-ce que tu habites ? (Where do you live?)",
+    "options": [
+     "Quand",
+     "Qui",
+     "Pourquoi",
+     "Où"
+    ],
+    "a": 3,
+    "why": "**où** = where."
+   },
+   {
+    "type": "choice",
+    "q": "＿＿ ça coûte ? (How much does it cost?)",
+    "options": [
+     "Combien",
+     "Quand",
+     "Comment",
+     "Qui"
+    ],
+    "a": 0,
+    "why": "**combien** = how much."
+   },
+   {
+    "type": "fill",
+    "q": "＿＿-ce que tu viens ? (Are you coming?)",
+    "a": [
+     "Est",
+     "est"
+    ],
+    "why": "**Est-ce que** introduces a question."
+   },
+   {
+    "type": "fill",
+    "q": "A-＿＿-elle faim ? (Is she hungry?)",
+    "a": [
+     "t"
+    ],
+    "why": "A **-t-** separates two vowels: **a-t-elle**."
+   },
+   {
+    "type": "order",
+    "q": "Make: Do you speak English? (vous, inversion)",
+    "tokens": [
+     "Parlez-vous",
+     "anglais"
+    ],
+    "a": [
+     "Parlez-vous",
+     "anglais"
+    ],
+    "why": "Inversion: **parlez-vous**."
+   }
+  ]
+ },
+ {
+  "id": "fr2-adj-agree",
+  "lesson": 2,
+  "title": "Adjectives agree",
+  "summary": "Add -e for feminine and -s for plural: petit, petite, petits, petites.",
+  "explain": "French adjectives **agree in gender and number** with the noun.\n\n| | masculine | feminine |\n|---|---|---|\n| singular | **petit** | **petite** |\n| plural | **petits** | **petites** |\n\n- Add **-e** for the feminine: **grand → grande**, **content → contente**.\n- Adjectives already ending in **-e** don't change: **un livre facile / une table facile**.\n- Add **-s** for the plural: **grands**, **grandes**.\n- Common changes: **-eux → -euse** (heureux → heureuse), **-if → -ive** (sportif → sportive), **-ien → -ienne** (italien → italienne), **-er → -ère** (cher → chère).\n- Irregular: **beau → belle**, **nouveau → nouvelle**, **vieux → vieille**.\n\n**Pitfalls**\n- The **-e** makes the final consonant audible: **petit** (puh-TEE) vs **petite** (puh-TEET).\n- With a mixed group of people, use the masculine plural: **Paul et Marie sont contents.**\n- **Colours** follow the same rule: **une robe rouge**, **des robes rouges**.",
+  "examples": [
+   {
+    "t": "Un petit garçon et une petite fille.",
+    "tr": "",
+    "en": "A little boy and a little girl."
+   },
+   {
+    "t": "Elle est contente.",
+    "tr": "",
+    "en": "She is happy."
+   },
+   {
+    "t": "Mes sœurs sont grandes.",
+    "tr": "",
+    "en": "My sisters are tall."
+   },
+   {
+    "t": "Ils sont heureux.",
+    "tr": "",
+    "en": "They are happy."
+   },
+   {
+    "t": "Une belle maison.",
+    "tr": "",
+    "en": "A beautiful house."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "q": "Elle est ＿＿. (happy, f.)",
+    "options": [
+     "content",
+     "contente",
+     "contentes",
+     "contents"
+    ],
+    "a": 1,
+    "why": "Feminine singular adds **-e**."
+   },
+   {
+    "type": "choice",
+    "q": "Mes frères sont ＿＿. (tall)",
+    "options": [
+     "grandes",
+     "grand",
+     "grande",
+     "grands"
+    ],
+    "a": 3,
+    "why": "Masculine plural: **-s**."
+   },
+   {
+    "type": "choice",
+    "q": "Feminine of **heureux**:",
+    "options": [
+     "heureuxse",
+     "heureuse",
+     "heureuxx",
+     "heureuxe"
+    ],
+    "a": 1,
+    "why": "**-eux** → **-euse**."
+   },
+   {
+    "type": "fill",
+    "q": "Une table ＿＿. (facile, f.)",
+    "a": [
+     "facile"
+    ],
+    "why": "Adjectives in **-e** don't change."
+   },
+   {
+    "type": "fill",
+    "q": "Une ＿＿ maison. (beau, f.)",
+    "a": [
+     "belle"
+    ],
+    "why": "**beau → belle** in the feminine."
+   },
+   {
+    "type": "order",
+    "q": "Make: The girls are happy.",
+    "tokens": [
+     "Les",
+     "filles",
+     "sont",
+     "contentes"
+    ],
+    "a": [
+     "Les",
+     "filles",
+     "sont",
+     "contentes"
+    ],
+    "why": "Feminine plural: **contentes**."
+   }
+  ]
+ },
+ {
+  "id": "fr3-adj-place",
+  "lesson": 3,
+  "title": "Where adjectives go",
+  "summary": "Most follow the noun; a few short ones come before it.",
+  "explain": "Most adjectives come **after** the noun: **une voiture rouge**, **un livre intéressant**.\n\nA small group comes **before** the noun. Remember **BAGS** (Beauty, Age, Goodness, Size):\n\n| | | |\n|---|---|---|\n| **beau / joli** | beautiful / pretty | **un beau jardin** |\n| **nouveau / vieux / jeune** | new / old / young | **une vieille maison** |\n| **bon / mauvais** | good / bad | **un bon repas** |\n| **grand / petit / gros / long** | big / small / fat / long | **une grande ville** |\n\n- Also before the noun: **premier, dernier, autre**.\n- Colours and nationalities always follow: **un chat noir**, **une amie française**.\n- Before a plural noun, **des** becomes **de**: **de beaux jardins**, **de petites maisons**.\n\n**Pitfalls**\n- Some adjectives change meaning: **un homme grand** (a tall man) vs **un grand homme** (a great man).\n- **beau / nouveau / vieux** take a special form before a vowel: **un bel hôtel**, **un nouvel ami**, **un vieil ami**.",
+  "examples": [
+   {
+    "t": "Une grande ville.",
+    "tr": "",
+    "en": "A big city."
+   },
+   {
+    "t": "Un chat noir.",
+    "tr": "",
+    "en": "A black cat."
+   },
+   {
+    "t": "Un bon repas.",
+    "tr": "",
+    "en": "A good meal."
+   },
+   {
+    "t": "Une amie française.",
+    "tr": "",
+    "en": "A French (female) friend."
+   },
+   {
+    "t": "Un bel hôtel.",
+    "tr": "",
+    "en": "A beautiful hotel."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "q": "Une voiture ＿＿. (red)",
+    "options": [
+     "petite",
+     "rouge",
+     "jolie",
+     "grande"
+    ],
+    "a": 1,
+    "why": "Colours follow the noun: **une voiture rouge**."
+   },
+   {
+    "type": "choice",
+    "q": "Un ＿＿ garçon. (a nice boy, bon)",
+    "options": [
+     "bien",
+     "bonne",
+     "bons",
+     "bon"
+    ],
+    "a": 3,
+    "why": "**bon** goes before the noun."
+   },
+   {
+    "type": "choice",
+    "q": "Which is correct?",
+    "options": [
+     "une petite maison",
+     "une maison petite",
+     "une petit maison",
+     "un petite maison"
+    ],
+    "a": 0,
+    "why": "**petit** comes before the noun and agrees: **petite**."
+   },
+   {
+    "type": "fill",
+    "q": "Un ＿＿ ami. (a new friend, before a vowel)",
+    "a": [
+     "nouvel"
+    ],
+    "why": "**nouveau** becomes **nouvel** before a vowel."
+   },
+   {
+    "type": "fill",
+    "q": "Un chat ＿＿. (black)",
+    "a": [
+     "noir"
+    ],
+    "why": "Colours follow the noun."
+   },
+   {
+    "type": "order",
+    "q": "Make: A big city.",
+    "tokens": [
+     "Une",
+     "grande",
+     "ville"
+    ],
+    "a": [
+     "Une",
+     "grande",
+     "ville"
+    ],
+    "why": "**grande** goes before the noun."
+   }
+  ]
+ },
+ {
+  "id": "fr3-aller",
+  "lesson": 3,
+  "title": "Aller and the near future",
+  "summary": "Je vais, tu vas… and aller + infinitive for what is coming.",
+  "explain": "**Aller** (*to go*) is irregular.\n\n| | aller |\n|---|---|\n| **je vais** | I go |\n| **tu vas** | you go |\n| **il / elle / on va** | he / she goes |\n| **nous allons** | we go |\n| **vous allez** | you go |\n| **ils / elles vont** | they go |\n\n**Futur proche**: **aller** + infinitive = going to do something.\n**Je vais manger.** = I'm going to eat. **Nous allons partir demain.** = We are going to leave tomorrow.\n\n- Negation wraps **aller**: **Je ne vais pas partir.**\n- **Ça va ?** and **Comment allez-vous ?** also use aller.\n- Places: **aller à** + town or place: **Je vais à Paris.** **Je vais au cinéma.**\n\n**Pitfalls**\n- **Il va** vs **ils vont**: **-ont** is the plural.\n- The infinitive stays unchanged: **je vais mangeR**, never *je vais mange*.",
+  "examples": [
+   {
+    "t": "Je vais au marché.",
+    "tr": "",
+    "en": "I'm going to the market."
+   },
+   {
+    "t": "Nous allons partir demain.",
+    "tr": "",
+    "en": "We're going to leave tomorrow."
+   },
+   {
+    "t": "Tu vas bien ?",
+    "tr": "",
+    "en": "Are you well?"
+   },
+   {
+    "t": "Ils vont arriver à midi.",
+    "tr": "",
+    "en": "They are going to arrive at noon."
+   },
+   {
+    "t": "Elle ne va pas venir.",
+    "tr": "",
+    "en": "She isn't going to come."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "q": "Nous ＿＿ au cinéma. (We're going to the cinema.)",
+    "options": [
+     "allons",
+     "allez",
+     "vont",
+     "vais"
+    ],
+    "a": 0,
+    "why": "**nous allons**."
+   },
+   {
+    "type": "choice",
+    "q": "Ils ＿＿ arriver demain.",
+    "options": [
+     "vais",
+     "va",
+     "allons",
+     "vont"
+    ],
+    "a": 3,
+    "why": "**ils vont** + infinitive."
+   },
+   {
+    "type": "choice",
+    "q": "Which means «I'm going to eat»?",
+    "options": [
+     "Je vais mange.",
+     "Je vais manger.",
+     "Je mange vais.",
+     "Je suis manger."
+    ],
+    "a": 1,
+    "why": "**aller** + infinitive."
+   },
+   {
+    "type": "fill",
+    "q": "Elle ＿＿ venir ce soir. (She is going to come.)",
+    "a": [
+     "va"
+    ],
+    "why": "**elle va**."
+   },
+   {
+    "type": "fill",
+    "q": "Tu ＿＿ bien ? (Are you well?)",
+    "a": [
+     "vas"
+    ],
+    "why": "**tu vas**."
+   },
+   {
+    "type": "order",
+    "q": "Make: We are going to leave tomorrow.",
+    "tokens": [
+     "Nous",
+     "allons",
+     "partir",
+     "demain"
+    ],
+    "a": [
+     "Nous",
+     "allons",
+     "partir",
+     "demain"
+    ],
+    "why": "**allons** + infinitive."
+   }
+  ]
+ },
+ {
+  "id": "fr3-possessives",
+  "lesson": 3,
+  "title": "My, your, his, her",
+  "summary": "mon / ma / mes: the word agrees with the thing owned.",
+  "explain": "A French possessive agrees with the **thing owned**, not with the owner.\n\n| owner | masc. sing. | fem. sing. | plural |\n|---|---|---|---|\n| my | **mon** | **ma** | **mes** |\n| your (tu) | **ton** | **ta** | **tes** |\n| his / her / its | **son** | **sa** | **ses** |\n| our | **notre** | **notre** | **nos** |\n| your (vous) | **votre** | **votre** | **vos** |\n| their | **leur** | **leur** | **leurs** |\n\n- **son père** = his father or her father; the word shows the gender of *père*, not of the owner.\n- Before a feminine noun starting with a vowel, use **mon / ton / son**: **mon amie**, **ton école**.\n- **de + owner** is another way: **le livre de Paul**.\n\n**Pitfalls**\n- **sa mère** is both \"his mother\" and \"her mother\": context tells you which.\n- **mon amie** is correct, even though *amie* is feminine.",
+  "examples": [
+   {
+    "t": "Mon frère habite à Lyon.",
+    "tr": "",
+    "en": "My brother lives in Lyon."
+   },
+   {
+    "t": "Ma sœur est étudiante.",
+    "tr": "",
+    "en": "My sister is a student."
+   },
+   {
+    "t": "Ses parents sont gentils.",
+    "tr": "",
+    "en": "His / her parents are kind."
+   },
+   {
+    "t": "Notre maison est grande.",
+    "tr": "",
+    "en": "Our house is big."
+   },
+   {
+    "t": "Voici mon amie Léa.",
+    "tr": "",
+    "en": "This is my friend Léa."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "q": "＿＿ mère travaille ici. (my mother)",
+    "options": [
+     "Le",
+     "Mon",
+     "Mes",
+     "Ma"
+    ],
+    "a": 3,
+    "why": "**mère** is feminine singular."
+   },
+   {
+    "type": "choice",
+    "q": "＿＿ amie s'appelle Léa. (my friend, f.)",
+    "options": [
+     "Mon",
+     "Mes",
+     "Ma",
+     "Son"
+    ],
+    "a": 0,
+    "why": "**mon** before a vowel, even for feminine nouns."
+   },
+   {
+    "type": "choice",
+    "q": "＿＿ parents sont gentils. (her parents)",
+    "options": [
+     "Leur",
+     "Son",
+     "Ses",
+     "Sa"
+    ],
+    "a": 2,
+    "why": "Plural noun: **ses**."
+   },
+   {
+    "type": "fill",
+    "q": "＿＿ voiture est rouge. (our car)",
+    "a": [
+     "notre",
+     "Notre"
+    ],
+    "why": "**notre** for singular nouns."
+   },
+   {
+    "type": "fill",
+    "q": "Ils aiment ＿＿ enfants. (their children)",
+    "a": [
+     "leurs"
+    ],
+    "why": "Plural: **leurs**."
+   },
+   {
+    "type": "order",
+    "q": "Make: My brother lives here.",
+    "tokens": [
+     "Mon",
+     "frère",
+     "habite",
+     "ici"
+    ],
+    "a": [
+     "Mon",
+     "frère",
+     "habite",
+     "ici"
+    ],
+    "why": "**frère** is masculine: **mon**."
+   }
+  ]
+ },
+ {
+  "id": "fr3-cest-il-est",
+  "lesson": 3,
+  "title": "C'est or il est?",
+  "summary": "c'est + noun; il est + adjective or job.",
+  "explain": "Both mean \"it is / he is\", but they work differently.\n\n- **C'est** + article + noun, or **c'est** + name: **C'est un livre.** **C'est Paul.** **C'est mon frère.**\n- **C'est** + adjective talks about an idea or a whole situation: **C'est bon !** **C'est difficile.**\n- **Il est / elle est** + adjective describes a specific noun: **Le livre est bon → Il est bon.**\n- **Il est / elle est** + job (no article): **Elle est médecin.** But with an article **c'est** is used: **C'est un médecin.**\n- Plural: **ce sont** (or just **c'est**): **Ce sont mes amis.**\n\n**Pitfalls**\n- **C'est** introduces; **il est** describes.\n- A name or a pronoun after c'est: **C'est lui**, **C'est moi** (never *il est moi*).",
+  "examples": [
+   {
+    "t": "C'est un livre.",
+    "tr": "",
+    "en": "It's a book."
+   },
+   {
+    "t": "C'est mon frère.",
+    "tr": "",
+    "en": "It's my brother."
+   },
+   {
+    "t": "Il est grand.",
+    "tr": "",
+    "en": "He is tall."
+   },
+   {
+    "t": "Elle est médecin.",
+    "tr": "",
+    "en": "She is a doctor."
+   },
+   {
+    "t": "C'est difficile.",
+    "tr": "",
+    "en": "It's difficult."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "q": "＿＿ ma sœur. (This is my sister.)",
+    "options": [
+     "Elle est",
+     "Ce sont",
+     "C'est",
+     "Il est"
+    ],
+    "a": 2,
+    "why": "**c'est** + possessive + noun."
+   },
+   {
+    "type": "choice",
+    "q": "＿＿ avocat. (He is a lawyer.)",
+    "options": [
+     "C'est",
+     "Ils sont",
+     "Il est",
+     "Il a"
+    ],
+    "a": 2,
+    "why": "A job without article: **il est avocat**."
+   },
+   {
+    "type": "choice",
+    "q": "＿＿ un bon restaurant. (It's a good restaurant.)",
+    "options": [
+     "Il est",
+     "Ils sont",
+     "C'est",
+     "Elle est"
+    ],
+    "a": 2,
+    "why": "With an article: **c'est**."
+   },
+   {
+    "type": "fill",
+    "q": "＿＿ grand. (He is tall.)",
+    "a": [
+     "Il est",
+     "il est"
+    ],
+    "why": "**il est** + adjective."
+   },
+   {
+    "type": "fill",
+    "q": "＿＿ mes amis. (They are my friends.)",
+    "a": [
+     "Ce sont",
+     "ce sont"
+    ],
+    "why": "Plural: **ce sont**."
+   },
+   {
+    "type": "order",
+    "q": "Make: It's my brother.",
+    "tokens": [
+     "C'est",
+     "mon",
+     "frère"
+    ],
+    "a": [
+     "C'est",
+     "mon",
+     "frère"
+    ],
+    "why": "**c'est** + noun phrase."
+   }
+  ]
+ },
+ {
+  "id": "fr4-partitive",
+  "lesson": 4,
+  "title": "Du, de la, des: some",
+  "summary": "Partitive articles for food, drink and things you can't count.",
+  "explain": "To say **some** of something uncountable (food, drink, abstract things), French uses the **partitive article**.\n\n| | |\n|---|---|\n| **du** + masculine | **du pain**, **du fromage** |\n| **de la** + feminine | **de la soupe**, **de la viande** |\n| **de l'** + vowel | **de l'eau**, **de l'argent** |\n| **des** + plural | **des pommes**, **des légumes** |\n\n- **Je mange du pain.** = I eat (some) bread. English can drop \"some\"; French cannot.\n- Compare: **J'aime le pain** (in general, the definite article) vs **Je mange du pain** (some).\n- Countable things use **un / une**: **un pain**, **une pomme**.\n\n**Pitfalls**\n- Don't say *je mange pain*: you must write **du pain**.\n- After **aimer, adorer, détester, préférer**, use **le / la / les**: **J'adore le chocolat.**\n- **du** is also \"of the\" in **le livre du professeur** (see lesson 6).",
+  "examples": [
+   {
+    "t": "Je mange du pain.",
+    "tr": "",
+    "en": "I'm eating some bread."
+   },
+   {
+    "t": "Elle boit de l'eau.",
+    "tr": "",
+    "en": "She drinks (some) water."
+   },
+   {
+    "t": "Nous achetons de la viande.",
+    "tr": "",
+    "en": "We buy some meat."
+   },
+   {
+    "t": "Ils mangent des fruits.",
+    "tr": "",
+    "en": "They eat fruit."
+   },
+   {
+    "t": "J'adore le chocolat.",
+    "tr": "",
+    "en": "I love chocolate."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "q": "Je bois ＿＿ café. (some coffee)",
+    "options": [
+     "du",
+     "des",
+     "de la",
+     "le"
+    ],
+    "a": 0,
+    "why": "**café** is masculine: **du café**."
+   },
+   {
+    "type": "choice",
+    "q": "Elle mange ＿＿ soupe. (some soup)",
+    "options": [
+     "des",
+     "du",
+     "la",
+     "de la"
+    ],
+    "a": 3,
+    "why": "**soupe** is feminine: **de la soupe**."
+   },
+   {
+    "type": "choice",
+    "q": "Il boit ＿＿ eau. (some water)",
+    "options": [
+     "de l'",
+     "du",
+     "de la",
+     "l'"
+    ],
+    "a": 0,
+    "why": "Before a vowel: **de l'**."
+   },
+   {
+    "type": "fill",
+    "q": "Nous mangeons ＿＿ légumes. (some vegetables)",
+    "a": [
+     "des"
+    ],
+    "why": "Plural: **des**."
+   },
+   {
+    "type": "fill",
+    "q": "J'adore ＿＿ chocolat. (I love chocolate.)",
+    "a": [
+     "le"
+    ],
+    "why": "After **adorer**, use **le**."
+   },
+   {
+    "type": "order",
+    "q": "Make: I'm eating some bread.",
+    "tokens": [
+     "Je",
+     "mange",
+     "du",
+     "pain"
+    ],
+    "a": [
+     "Je",
+     "mange",
+     "du",
+     "pain"
+    ],
+    "why": "**du** + masculine noun."
+   }
+  ]
+ },
+ {
+  "id": "fr4-de-negation",
+  "lesson": 4,
+  "title": "Pas de, beaucoup de",
+  "summary": "After a negation or a quantity, the article becomes de.",
+  "explain": "After a **negation** or a **quantity word**, the articles **un, une, du, de la, des** become **de** (**d'** before a vowel).\n\n- **J'ai du pain.** → **Je n'ai pas de pain.**\n- **Il a des amis.** → **Il n'a pas d'amis.**\n- **Elle mange de la viande.** → **Elle ne mange pas de viande.**\n\nThe same happens after quantity words:\n\n| | |\n|---|---|\n| **beaucoup de** | a lot of: **beaucoup de gens** |\n| **un peu de** | a little: **un peu de sucre** |\n| **trop de** | too much: **trop de bruit** |\n| **assez de** | enough: **assez d'argent** |\n| **un verre de / une bouteille de** | **un verre d'eau** |\n\n**Pitfalls**\n- **Ce n'est pas un livre** keeps **un**: with **être** the article is kept.\n- **Je n'aime pas le café** keeps **le**: only indefinite/partitive articles change.\n- **Il y a** + negation: **Il n'y a pas de problème.**",
+  "examples": [
+   {
+    "t": "Je n'ai pas de frère.",
+    "tr": "",
+    "en": "I don't have a brother."
+   },
+   {
+    "t": "Il ne boit pas de café.",
+    "tr": "",
+    "en": "He doesn't drink coffee."
+   },
+   {
+    "t": "Il y a beaucoup de monde.",
+    "tr": "",
+    "en": "There are lots of people."
+   },
+   {
+    "t": "Un verre d'eau, s'il vous plaît.",
+    "tr": "",
+    "en": "A glass of water, please."
+   },
+   {
+    "t": "Ce n'est pas un problème.",
+    "tr": "",
+    "en": "It's not a problem."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "q": "Je n'ai pas ＿＿ argent. (I have no money.)",
+    "options": [
+     "d'",
+     "du",
+     "l'",
+     "de l'"
+    ],
+    "a": 0,
+    "why": "After a negation: **pas d'argent**."
+   },
+   {
+    "type": "choice",
+    "q": "Il mange ＿＿ fruits. (a lot of fruit)",
+    "options": [
+     "beaucoup de",
+     "beaucoup du",
+     "beaucoup des",
+     "beaucoup"
+    ],
+    "a": 0,
+    "why": "Quantity word + **de**."
+   },
+   {
+    "type": "choice",
+    "q": "Which is correct?",
+    "options": [
+     "Ce n'est pas livre.",
+     "Ce n'est pas du livre.",
+     "Ce n'est pas un livre.",
+     "Ce n'est pas de livre."
+    ],
+    "a": 2,
+    "why": "After **être**, the article stays."
+   },
+   {
+    "type": "fill",
+    "q": "Elle ne mange pas ＿＿ viande. (She doesn't eat meat.)",
+    "a": [
+     "de"
+    ],
+    "why": "**pas de**."
+   },
+   {
+    "type": "fill",
+    "q": "Un verre ＿＿ eau. (A glass of water)",
+    "a": [
+     "d'"
+    ],
+    "why": "**de** becomes **d'** before a vowel."
+   },
+   {
+    "type": "order",
+    "q": "Make: I don't have a brother.",
+    "tokens": [
+     "Je",
+     "n'ai",
+     "pas",
+     "de",
+     "frère"
+    ],
+    "a": [
+     "Je",
+     "n'ai",
+     "pas",
+     "de",
+     "frère"
+    ],
+    "why": "**pas de** after the negation."
+   }
+  ]
+ },
+ {
+  "id": "fr4-ir-verbs",
+  "lesson": 4,
+  "title": "Regular -ir verbs",
+  "summary": "Finir: finis, finis, finit, finissons, finissez, finissent.",
+  "explain": "A second group of regular verbs ends in **-ir**. Remove **-ir** and add the endings (note the extra **-iss-** in the plural).\n\n| | finir (to finish) |\n|---|---|\n| je | **finis** |\n| tu | **finis** |\n| il / elle / on | **finit** |\n| nous | **finissons** |\n| vous | **finissez** |\n| ils / elles | **finissent** |\n\n- Like finir: **choisir** (to choose), **réussir** (to succeed), **grandir** (to grow), **réfléchir** (to think).\n- Some **-ir** verbs are irregular and don't take **-iss-**: **partir** (je pars, nous partons), **dormir** (je dors), **sortir** (je sors), **venir** (je viens, nous venons).\n\n**Pitfalls**\n- **Je finis, tu finis** are identical in sound.\n- Don't use the **-iss-** pattern for **partir, dormir, sortir, ouvrir**.",
+  "examples": [
+   {
+    "t": "Je finis à cinq heures.",
+    "tr": "",
+    "en": "I finish at five."
+   },
+   {
+    "t": "Tu choisis le poulet ?",
+    "tr": "",
+    "en": "Are you choosing the chicken?"
+   },
+   {
+    "t": "Nous finissons le travail.",
+    "tr": "",
+    "en": "We are finishing the work."
+   },
+   {
+    "t": "Ils réussissent toujours.",
+    "tr": "",
+    "en": "They always succeed."
+   },
+   {
+    "t": "Je pars demain.",
+    "tr": "",
+    "en": "I'm leaving tomorrow."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "q": "Nous ＿＿ à six heures. (finir)",
+    "options": [
+     "finissent",
+     "finit",
+     "finissons",
+     "finons"
+    ],
+    "a": 2,
+    "why": "Plural stems add **-iss-**."
+   },
+   {
+    "type": "choice",
+    "q": "Elle ＿＿ un livre. (choisir)",
+    "options": [
+     "choisisse",
+     "choisissent",
+     "choisit",
+     "choisis"
+    ],
+    "a": 2,
+    "why": "**elle** takes **-it**."
+   },
+   {
+    "type": "choice",
+    "q": "Je ＿＿ demain. (partir)",
+    "options": [
+     "pars",
+     "pare",
+     "partons",
+     "partis"
+    ],
+    "a": 0,
+    "why": "**partir** is irregular: **je pars**."
+   },
+   {
+    "type": "fill",
+    "q": "Vous ＿＿ le travail ? (finir)",
+    "a": [
+     "finissez"
+    ],
+    "why": "**vous finissez**."
+   },
+   {
+    "type": "fill",
+    "q": "Ils ＿＿ le menu. (choisir)",
+    "a": [
+     "choisissent"
+    ],
+    "why": "**ils choisissent**."
+   },
+   {
+    "type": "order",
+    "q": "Make: We finish at five.",
+    "tokens": [
+     "Nous",
+     "finissons",
+     "à",
+     "cinq",
+     "heures"
+    ],
+    "a": [
+     "Nous",
+     "finissons",
+     "à",
+     "cinq",
+     "heures"
+    ],
+    "why": "**nous finissons**."
+   }
+  ]
+ },
+ {
+  "id": "fr4-numbers-dates",
+  "lesson": 4,
+  "title": "Counting and dates",
+  "summary": "The days, months and the numbers up to 100.",
+  "explain": "**Numbers** 1-20: un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix, onze, douze, treize, quatorze, quinze, seize, dix-sept, dix-huit, dix-neuf, vingt.\n\nTens: **vingt, trente, quarante, cinquante, soixante**; then it gets stranger:\n\n| | |\n|---|---|\n| 70 | **soixante-dix** (60 + 10) |\n| 80 | **quatre-vingts** (4 × 20) |\n| 90 | **quatre-vingt-dix** (4 × 20 + 10) |\n| 21, 31… | **vingt et un**, **trente et un** |\n| 22, 32… | **vingt-deux**, **trente-deux** (hyphens) |\n\nIn Belgium and Switzerland you may hear **septante, huitante / octante, nonante**.\n\n**Days**: lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche (no capitals). **Le lundi** = every Monday; **lundi** = this coming Monday.\n\n**Date**: **le** + number + month: **le 14 juillet**. Only the first of the month is ordinal: **le premier mai**.\n\n**Pitfalls**\n- **quatre-vingts** loses its **-s** before another number: **quatre-vingt-deux**.\n- Days and months are written with a small letter.",
+  "examples": [
+   {
+    "t": "J'ai vingt et un ans.",
+    "tr": "",
+    "en": "I am twenty-one."
+   },
+   {
+    "t": "Ça coûte quatre-vingts euros.",
+    "tr": "",
+    "en": "It costs eighty euros."
+   },
+   {
+    "t": "Nous sommes le 14 juillet.",
+    "tr": "",
+    "en": "It's 14 July."
+   },
+   {
+    "t": "Le lundi, je travaille.",
+    "tr": "",
+    "en": "On Mondays I work."
+   },
+   {
+    "t": "C'est le premier mai.",
+    "tr": "",
+    "en": "It's the first of May."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "q": "How do you say 70?",
+    "options": [
+     "soixante-sept",
+     "septante-dix",
+     "quatre-vingt-dix",
+     "soixante-dix"
+    ],
+    "a": 3,
+    "why": "**soixante-dix** (60 + 10)."
+   },
+   {
+    "type": "choice",
+    "q": "80 in standard French:",
+    "options": [
+     "quatre-vingts",
+     "huitante",
+     "quatre-dix",
+     "soixante-vingt"
+    ],
+    "a": 0,
+    "why": "**quatre-vingts** (4 × 20)."
+   },
+   {
+    "type": "choice",
+    "q": "«Every Monday» is:",
+    "options": [
+     "un lundi",
+     "le lundi",
+     "les lundi",
+     "lundi"
+    ],
+    "a": 1,
+    "why": "**le lundi** = every Monday."
+   },
+   {
+    "type": "fill",
+    "q": "J'ai vingt ＿＿ un ans. (21)",
+    "a": [
+     "et"
+    ],
+    "why": "**vingt et un**."
+   },
+   {
+    "type": "fill",
+    "q": "C'est le ＿＿ mai. (the 1st of May)",
+    "a": [
+     "premier"
+    ],
+    "why": "Only the first is ordinal: **le premier mai**."
+   },
+   {
+    "type": "order",
+    "q": "Make: It's the 14th of July.",
+    "tokens": [
+     "C'est",
+     "le",
+     "14",
+     "juillet"
+    ],
+    "a": [
+     "C'est",
+     "le",
+     "14",
+     "juillet"
+    ],
+    "why": "**le** + number + month."
+   }
+  ]
+ },
+ {
+  "id": "fr5-re-verbs",
+  "lesson": 5,
+  "title": "Regular -re verbs",
+  "summary": "Attendre: attends, attends, attend, attendons, attendez, attendent.",
+  "explain": "The third group of regular verbs ends in **-re**. Remove **-re** and add these endings.\n\n| | attendre (to wait) |\n|---|---|\n| je | **attends** |\n| tu | **attends** |\n| il / elle / on | **attend** |\n| nous | **attendons** |\n| vous | **attendez** |\n| ils / elles | **attendent** |\n\n- Like attendre: **répondre** (to answer), **entendre** (to hear), **vendre** (to sell), **perdre** (to lose), **descendre** (to go down).\n- The **-d** is silent in the singular (*il attend*) but sounds in the plural (*ils attendent*).\n- With **il / elle**, no ending is added: **il attend**, **elle répond**.\n- Inversion: **attend-il ?** (the **d** is pronounced **t**).\n\n**Pitfalls**\n- **attendre** means \"to wait **for**\": **J'attends le bus.** (no preposition).\n- Not every verb in **-re** is regular: **prendre, faire, dire, lire, écrire, boire** are irregular (see the next points).",
+  "examples": [
+   {
+    "t": "J'attends le bus.",
+    "tr": "",
+    "en": "I'm waiting for the bus."
+   },
+   {
+    "t": "Il répond à la question.",
+    "tr": "",
+    "en": "He answers the question."
+   },
+   {
+    "t": "Nous vendons notre voiture.",
+    "tr": "",
+    "en": "We are selling our car."
+   },
+   {
+    "t": "Vous entendez la musique ?",
+    "tr": "",
+    "en": "Do you hear the music?"
+   },
+   {
+    "t": "Ils perdent toujours.",
+    "tr": "",
+    "en": "They always lose."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "q": "Tu ＿＿ le train. (attendre)",
+    "options": [
+     "attends",
+     "attend",
+     "attendes",
+     "attendez"
+    ],
+    "a": 0,
+    "why": "**tu attends**."
+   },
+   {
+    "type": "choice",
+    "q": "Elle ＿＿ à la question. (répondre)",
+    "options": [
+     "répond",
+     "répondt",
+     "réponds",
+     "répondent"
+    ],
+    "a": 0,
+    "why": "**elle répond**: no ending."
+   },
+   {
+    "type": "choice",
+    "q": "Nous ＿＿ la maison. (vendre)",
+    "options": [
+     "vends",
+     "vendent",
+     "vendez",
+     "vendons"
+    ],
+    "a": 3,
+    "why": "**nous vendons**."
+   },
+   {
+    "type": "fill",
+    "q": "Ils ＿＿ le bus. (attendre)",
+    "a": [
+     "attendent"
+    ],
+    "why": "**ils attendent**."
+   },
+   {
+    "type": "fill",
+    "q": "Vous ＿＿ à ma question ? (répondre)",
+    "a": [
+     "répondez"
+    ],
+    "why": "**vous répondez**."
+   },
+   {
+    "type": "order",
+    "q": "Make: I'm waiting for the bus.",
+    "tokens": [
+     "J'attends",
+     "le",
+     "bus"
+    ],
+    "a": [
+     "J'attends",
+     "le",
+     "bus"
+    ],
+    "why": "No preposition after **attendre**."
+   }
+  ]
+ },
+ {
+  "id": "fr5-faire",
+  "lesson": 5,
+  "title": "Faire: to do, to make",
+  "summary": "Je fais, tu fais… plus weather and activity phrases.",
+  "explain": "**Faire** (*to do, to make*) is irregular and used all the time.\n\n| | faire |\n|---|---|\n| **je fais** | I do |\n| **tu fais** | you do |\n| **il / elle / on fait** | he / she does |\n| **nous faisons** | we do |\n| **vous faites** | you do |\n| **ils / elles font** | they do |\n\nTypical uses:\n\n- **Qu'est-ce que tu fais ?** = What are you doing?\n- Weather: **Il fait beau / chaud / froid / du vent.**\n- Sport and hobbies: **faire du sport, faire de la musique, faire du vélo**.\n- Chores: **faire la cuisine, faire les courses, faire le ménage**.\n- Shopping and time: **faire attention** (be careful), **faire un voyage**.\n\n**Pitfalls**\n- **vous faites** and **ils font** are irregular (not *faisez, faisent*).\n- Pronunciation: **nous faisons** is **fuh-ZOH**, not *fay-ZOH*.",
+  "examples": [
+   {
+    "t": "Qu'est-ce que tu fais ?",
+    "tr": "",
+    "en": "What are you doing?"
+   },
+   {
+    "t": "Il fait beau aujourd'hui.",
+    "tr": "",
+    "en": "The weather is nice today."
+   },
+   {
+    "t": "Nous faisons les courses.",
+    "tr": "",
+    "en": "We are doing the shopping."
+   },
+   {
+    "t": "Vous faites du sport ?",
+    "tr": "",
+    "en": "Do you play sport?"
+   },
+   {
+    "t": "Ils font la cuisine.",
+    "tr": "",
+    "en": "They are cooking."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "q": "Vous ＿＿ du sport ? (faire)",
+    "options": [
+     "faisez",
+     "faisons",
+     "font",
+     "faites"
+    ],
+    "a": 3,
+    "why": "**vous faites**."
+   },
+   {
+    "type": "choice",
+    "q": "Ils ＿＿ la cuisine. (faire)",
+    "options": [
+     "fait",
+     "font",
+     "faites",
+     "faisent"
+    ],
+    "a": 1,
+    "why": "**ils font**."
+   },
+   {
+    "type": "choice",
+    "q": "«It's cold» in French:",
+    "options": [
+     "Il a froid.",
+     "Il y a froid.",
+     "Il est froid.",
+     "Il fait froid."
+    ],
+    "a": 3,
+    "why": "Weather uses **faire**: **il fait froid**."
+   },
+   {
+    "type": "fill",
+    "q": "Qu'est-ce que tu ＿＿ ? (faire)",
+    "a": [
+     "fais"
+    ],
+    "why": "**tu fais**."
+   },
+   {
+    "type": "fill",
+    "q": "Nous ＿＿ les courses. (faire)",
+    "a": [
+     "faisons"
+    ],
+    "why": "**nous faisons**."
+   },
+   {
+    "type": "order",
+    "q": "Make: What are you doing? (tu)",
+    "tokens": [
+     "Qu'est-ce",
+     "que",
+     "tu",
+     "fais"
+    ],
+    "a": [
+     "Qu'est-ce",
+     "que",
+     "tu",
+     "fais"
+    ],
+    "why": "**tu fais**."
+   }
+  ]
+ },
+ {
+  "id": "fr5-prendre",
+  "lesson": 5,
+  "title": "Prendre and its family",
+  "summary": "Prendre, apprendre, comprendre share one pattern.",
+  "explain": "**Prendre** (*to take; to have food or drink*) is irregular. **Apprendre** (to learn) and **comprendre** (to understand) copy it.\n\n| | prendre |\n|---|---|\n| **je prends** | I take |\n| **tu prends** | you take |\n| **il / elle / on prend** | he / she takes |\n| **nous prenons** | we take |\n| **vous prenez** | you take |\n| **ils / elles prennent** | they take |\n\n- Transport: **Je prends le bus.**\n- Food and drink: **Je prends un café.** / **Qu'est-ce que vous prenez ?**\n- Also: **apprendre → j'apprends, nous apprenons**; **comprendre → je comprends, ils comprennent**.\n\n**Pitfalls**\n- The **nn** of **prennent** signals the plural: **il prend** (no sound) vs **ils prennent** (puh-REN).\n- **Apprendre à** + infinitive: **J'apprends à nager.**",
+  "examples": [
+   {
+    "t": "Je prends le bus.",
+    "tr": "",
+    "en": "I take the bus."
+   },
+   {
+    "t": "Nous prenons un café.",
+    "tr": "",
+    "en": "We're having a coffee."
+   },
+   {
+    "t": "Ils prennent le train.",
+    "tr": "",
+    "en": "They take the train."
+   },
+   {
+    "t": "Tu comprends ?",
+    "tr": "",
+    "en": "Do you understand?"
+   },
+   {
+    "t": "J'apprends le français.",
+    "tr": "",
+    "en": "I'm learning French."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "q": "Nous ＿＿ le train. (prendre)",
+    "options": [
+     "prennent",
+     "prenez",
+     "prends",
+     "prenons"
+    ],
+    "a": 3,
+    "why": "**nous prenons**."
+   },
+   {
+    "type": "choice",
+    "q": "Ils ＿＿ un café. (prendre)",
+    "options": [
+     "prenent",
+     "prenons",
+     "prend",
+     "prennent"
+    ],
+    "a": 3,
+    "why": "**ils prennent**."
+   },
+   {
+    "type": "choice",
+    "q": "Tu ＿＿ le français ? (comprendre)",
+    "options": [
+     "comprenez",
+     "comprend",
+     "comprennes",
+     "comprends"
+    ],
+    "a": 3,
+    "why": "**tu comprends**."
+   },
+   {
+    "type": "fill",
+    "q": "Vous ＿＿ un thé ? (prendre)",
+    "a": [
+     "prenez"
+    ],
+    "why": "**vous prenez**."
+   },
+   {
+    "type": "fill",
+    "q": "J'＿＿ le français. (apprendre)",
+    "a": [
+     "apprends"
+    ],
+    "why": "**j'apprends**."
+   },
+   {
+    "type": "order",
+    "q": "Make: I take the bus.",
+    "tokens": [
+     "Je",
+     "prends",
+     "le",
+     "bus"
+    ],
+    "a": [
+     "Je",
+     "prends",
+     "le",
+     "bus"
+    ],
+    "why": "**je prends**."
+   }
+  ]
+ },
+ {
+  "id": "fr5-modal",
+  "lesson": 5,
+  "title": "Vouloir, pouvoir, devoir",
+  "summary": "Want, can, must: three irregular verbs followed by an infinitive.",
+  "explain": "Three essential verbs, usually followed by an **infinitive**.\n\n| | vouloir (want) | pouvoir (can) | devoir (must) |\n|---|---|---|---|\n| je | **veux** | **peux** | **dois** |\n| tu | **veux** | **peux** | **dois** |\n| il / elle / on | **veut** | **peut** | **doit** |\n| nous | **voulons** | **pouvons** | **devons** |\n| vous | **voulez** | **pouvez** | **devez** |\n| ils / elles | **veulent** | **peuvent** | **doivent** |\n\n- **Je veux un café.** (a noun) and **Je veux partir.** (an infinitive).\n- **Je peux t'aider ?** = Can I help you?\n- **Je dois partir.** = I have to leave.\n- **Je voudrais** (I would like) is the polite way to order: **Je voudrais un thé, s'il vous plaît.**\n- Negation wraps the first verb: **Je ne peux pas venir.**\n\n**Pitfalls**\n- Never say *je veux de partir*: no preposition before the infinitive.\n- **Je veux** is blunt in a shop or restaurant; prefer **je voudrais**.",
+  "examples": [
+   {
+    "t": "Je veux un café.",
+    "tr": "",
+    "en": "I want a coffee."
+   },
+   {
+    "t": "Tu peux venir demain ?",
+    "tr": "",
+    "en": "Can you come tomorrow?"
+   },
+   {
+    "t": "Nous devons partir.",
+    "tr": "",
+    "en": "We have to leave."
+   },
+   {
+    "t": "Elle veut apprendre le français.",
+    "tr": "",
+    "en": "She wants to learn French."
+   },
+   {
+    "t": "Je voudrais l'addition.",
+    "tr": "",
+    "en": "I would like the bill."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "q": "Je ＿＿ partir. (I have to leave.)",
+    "options": [
+     "dois",
+     "doivent",
+     "devons",
+     "doit"
+    ],
+    "a": 0,
+    "why": "**je dois**."
+   },
+   {
+    "type": "choice",
+    "q": "Nous ＿＿ venir demain. (We can…)",
+    "options": [
+     "pouvons",
+     "pouvez",
+     "peux",
+     "peuvent"
+    ],
+    "a": 0,
+    "why": "**nous pouvons**."
+   },
+   {
+    "type": "choice",
+    "q": "To order politely, say:",
+    "options": [
+     "Je veux un café.",
+     "Je voulez un café.",
+     "Je voudrais un café.",
+     "Je veux de café."
+    ],
+    "a": 2,
+    "why": "**je voudrais** is polite."
+   },
+   {
+    "type": "fill",
+    "q": "Ils ＿＿ partir. (They want to leave.)",
+    "a": [
+     "veulent"
+    ],
+    "why": "**ils veulent**."
+   },
+   {
+    "type": "fill",
+    "q": "Tu ＿＿ m'aider ? (Can you help me?)",
+    "a": [
+     "peux"
+    ],
+    "why": "**tu peux**."
+   },
+   {
+    "type": "order",
+    "q": "Make: I can't come.",
+    "tokens": [
+     "Je",
+     "ne",
+     "peux",
+     "pas",
+     "venir"
+    ],
+    "a": [
+     "Je",
+     "ne",
+     "peux",
+     "pas",
+     "venir"
+    ],
+    "why": "Negation wraps **peux**."
+   }
+  ]
+ },
+ {
+  "id": "fr6-a-de",
+  "lesson": 6,
+  "title": "À, de, au, du",
+  "summary": "à + le = au, à + les = aux, de + le = du, de + les = des.",
+  "explain": "**à** (to, at, in) and **de** (of, from) merge with **le** and **les**.\n\n| | + le | + la | + l' | + les |\n|---|---|---|---|---|\n| **à** | **au** | à la | à l' | **aux** |\n| **de** | **du** | de la | de l' | **des** |\n\n- **Je vais au cinéma.** / **Je vais à la gare.** / **Je vais à l'école.** / **Je parle aux voisins.**\n- **Le livre du professeur** / **la voiture de ma mère** / **le prix des billets**.\n- **venir de** = to come from: **Je viens de Lyon**, **Il vient du marché**.\n- **jouer au** + sport, **jouer de la** + instrument: **jouer au football, jouer de la guitare**.\n\n**Pitfalls**\n- **au / du** are only made with **le**: never *à la* → *au*.\n- This **du** (of the) is not the partitive **du** (some, lesson 4): context shows which.",
+  "examples": [
+   {
+    "t": "Je vais au cinéma.",
+    "tr": "",
+    "en": "I'm going to the cinema."
+   },
+   {
+    "t": "Il vient du marché.",
+    "tr": "",
+    "en": "He comes from the market."
+   },
+   {
+    "t": "Nous parlons aux voisins.",
+    "tr": "",
+    "en": "We talk to the neighbours."
+   },
+   {
+    "t": "Voici la voiture de ma mère.",
+    "tr": "",
+    "en": "Here is my mother's car."
+   },
+   {
+    "t": "Elle joue au football.",
+    "tr": "",
+    "en": "She plays football."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "q": "Je vais ＿＿ cinéma. (to the cinema)",
+    "options": [
+     "au",
+     "aux",
+     "à la",
+     "du"
+    ],
+    "a": 0,
+    "why": "**à + le = au**."
+   },
+   {
+    "type": "choice",
+    "q": "Il parle ＿＿ voisins. (to the neighbours)",
+    "options": [
+     "à les",
+     "aux",
+     "au",
+     "des"
+    ],
+    "a": 1,
+    "why": "**à + les = aux**."
+   },
+   {
+    "type": "choice",
+    "q": "Le livre ＿＿ professeur. (of the teacher)",
+    "options": [
+     "au",
+     "des",
+     "du",
+     "de la"
+    ],
+    "a": 2,
+    "why": "**de + le = du**."
+   },
+   {
+    "type": "fill",
+    "q": "Nous allons ＿＿ gare. (to the station)",
+    "a": [
+     "à la"
+    ],
+    "why": "**gare** is feminine: no contraction."
+   },
+   {
+    "type": "fill",
+    "q": "Elle joue ＿＿ football. (plays football)",
+    "a": [
+     "au"
+    ],
+    "why": "**jouer à + le = jouer au**."
+   },
+   {
+    "type": "order",
+    "q": "Make: He comes from the market.",
+    "tokens": [
+     "Il",
+     "vient",
+     "du",
+     "marché"
+    ],
+    "a": [
+     "Il",
+     "vient",
+     "du",
+     "marché"
+    ],
+    "why": "**de + le = du**."
+   }
+  ]
+ },
+ {
+  "id": "fr6-places",
+  "lesson": 6,
+  "title": "Cities, countries, places",
+  "summary": "à Paris, en France, au Canada, aux États-Unis.",
+  "explain": "To say \"in / to\" a place, the preposition depends on the type of place.\n\n| place | preposition | example |\n|---|---|---|\n| city | **à** | **à Paris** |\n| feminine country (ends in -e) | **en** | **en France, en Italie** |\n| masculine country | **au** | **au Canada, au Japon** |\n| plural country | **aux** | **aux États-Unis** |\n| country starting with a vowel | **en** | **en Iran, en Angleterre** |\n\n\"From\" works the same way: **de** + city / **de** + feminine country (**de France**) / **du** + masculine country (**du Canada**) / **des** + plural (**des États-Unis**).\n\nCommon countries: **la France, l'Allemagne, l'Espagne, l'Italie, l'Angleterre, la Suisse** (feminine); **le Canada, le Portugal, le Japon, le Maroc** (masculine).\n\n**Pitfalls**\n- **Le Mexique** is masculine even though it ends in **-e**: **au Mexique**.\n- With a **-e** ending, nearly all countries are feminine.\n- For a person's home: **chez**: **Je suis chez Paul.**",
+  "examples": [
+   {
+    "t": "J'habite à Paris.",
+    "tr": "",
+    "en": "I live in Paris."
+   },
+   {
+    "t": "Elle va en Italie.",
+    "tr": "",
+    "en": "She is going to Italy."
+   },
+   {
+    "t": "Nous voyageons au Japon.",
+    "tr": "",
+    "en": "We are travelling to Japan."
+   },
+   {
+    "t": "Il habite aux États-Unis.",
+    "tr": "",
+    "en": "He lives in the United States."
+   },
+   {
+    "t": "Je viens de France.",
+    "tr": "",
+    "en": "I come from France."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "q": "J'habite ＿＿ Berlin. (in Berlin)",
+    "options": [
+     "aux",
+     "à",
+     "en",
+     "au"
+    ],
+    "a": 1,
+    "why": "Cities take **à**."
+   },
+   {
+    "type": "choice",
+    "q": "Nous allons ＿＿ Espagne. (to Spain)",
+    "options": [
+     "au",
+     "à",
+     "aux",
+     "en"
+    ],
+    "a": 3,
+    "why": "**l'Espagne** is feminine: **en**."
+   },
+   {
+    "type": "choice",
+    "q": "Il habite ＿＿ Canada. (in Canada)",
+    "options": [
+     "aux",
+     "au",
+     "à",
+     "en"
+    ],
+    "a": 1,
+    "why": "**le Canada** is masculine: **au**."
+   },
+   {
+    "type": "fill",
+    "q": "Elle vient ＿＿ Japon. (from Japan)",
+    "a": [
+     "du"
+    ],
+    "why": "**de + le = du Japon**."
+   },
+   {
+    "type": "fill",
+    "q": "Ils vont ＿＿ États-Unis. (to the United States)",
+    "a": [
+     "aux"
+    ],
+    "why": "Plural country: **aux**."
+   },
+   {
+    "type": "order",
+    "q": "Make: She is going to Italy.",
+    "tokens": [
+     "Elle",
+     "va",
+     "en",
+     "Italie"
+    ],
+    "a": [
+     "Elle",
+     "va",
+     "en",
+     "Italie"
+    ],
+    "why": "Feminine country: **en**."
+   }
+  ]
+ },
+ {
+  "id": "fr6-prep-place",
+  "lesson": 6,
+  "title": "Prepositions of place",
+  "summary": "sur, sous, dans, devant, derrière, entre, près de…",
+  "explain": "Prepositions tell you where something is.\n\n| | |\n|---|---|\n| **sur** | on: **sur la table** |\n| **sous** | under: **sous la chaise** |\n| **dans** | in(side): **dans le sac** |\n| **devant** | in front of |\n| **derrière** | behind |\n| **entre** | between: **entre la banque et la poste** |\n| **à côté de** | next to |\n| **en face de** | opposite |\n| **près de / loin de** | near / far from |\n| **à droite / à gauche (de)** | on the right / left (of) |\n\n- **de** merges as usual: **près du parc**, **en face de la gare**, **à côté des toilettes**.\n- Directions: **Tournez à droite. Allez tout droit.**\n- **là-bas** = over there; **ici** = here.\n\n**Pitfalls**\n- **dans** + place: **dans** the room; **en** + country: **en France**.\n- **près de** is \"near\" (distance); **à côté de** is \"right beside\".",
+  "examples": [
+   {
+    "t": "Le livre est sur la table.",
+    "tr": "",
+    "en": "The book is on the table."
+   },
+   {
+    "t": "Le chat est sous la chaise.",
+    "tr": "",
+    "en": "The cat is under the chair."
+   },
+   {
+    "t": "La banque est entre la poste et le café.",
+    "tr": "",
+    "en": "The bank is between the post office and the café."
+   },
+   {
+    "t": "L'hôtel est près du parc.",
+    "tr": "",
+    "en": "The hotel is near the park."
+   },
+   {
+    "t": "Tournez à droite.",
+    "tr": "",
+    "en": "Turn right."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "q": "Le chat est ＿＿ la chaise. (under)",
+    "options": [
+     "sur",
+     "sous",
+     "devant",
+     "dans"
+    ],
+    "a": 1,
+    "why": "**sous** = under."
+   },
+   {
+    "type": "choice",
+    "q": "La pharmacie est ＿＿ de la poste. (opposite)",
+    "options": [
+     "en face",
+     "derrière",
+     "entre",
+     "dans"
+    ],
+    "a": 0,
+    "why": "**en face de** = opposite."
+   },
+   {
+    "type": "choice",
+    "q": "L'hôtel est ＿＿ parc. (near the park)",
+    "options": [
+     "près au",
+     "près du",
+     "près des",
+     "près de le"
+    ],
+    "a": 1,
+    "why": "**de + le = du**."
+   },
+   {
+    "type": "fill",
+    "q": "La banque est ＿＿ la poste et le café. (between)",
+    "a": [
+     "entre"
+    ],
+    "why": "**entre** = between."
+   },
+   {
+    "type": "fill",
+    "q": "Les clés sont ＿＿ mon sac. (in)",
+    "a": [
+     "dans"
+    ],
+    "why": "**dans** = in(side)."
+   },
+   {
+    "type": "order",
+    "q": "Make: The book is on the table.",
+    "tokens": [
+     "Le",
+     "livre",
+     "est",
+     "sur",
+     "la",
+     "table"
+    ],
+    "a": [
+     "Le",
+     "livre",
+     "est",
+     "sur",
+     "la",
+     "table"
+    ],
+    "why": "**sur** = on."
+   }
+  ]
+ },
+ {
+  "id": "fr6-venir-de",
+  "lesson": 6,
+  "title": "Venir and the recent past",
+  "summary": "Venir de + infinitive = to have just done something.",
+  "explain": "**Venir** (*to come*) is irregular.\n\n| | venir |\n|---|---|\n| **je viens** | I come |\n| **tu viens** | you come |\n| **il / elle / on vient** | he / she comes |\n| **nous venons** | we come |\n| **vous venez** | you come |\n| **ils / elles viennent** | they come |\n\n- **Je viens de Lyon.** = I come from Lyon.\n- **venir de** + infinitive = have just…: **Je viens de manger.** = I have just eaten. **Elle vient d'arriver.** = She has just arrived.\n- Like venir: **revenir** (to come back), **devenir** (to become), **tenir** (to hold: *je tiens*).\n\n**Pitfalls**\n- **Il vient** vs **ils viennent**: the plural has **-nn-** (*vyen*).\n- **aller + infinitive** = near future; **venir de + infinitive** = recent past.",
+  "examples": [
+   {
+    "t": "Je viens de Lyon.",
+    "tr": "",
+    "en": "I come from Lyon."
+   },
+   {
+    "t": "Elle vient d'arriver.",
+    "tr": "",
+    "en": "She has just arrived."
+   },
+   {
+    "t": "Nous venons de manger.",
+    "tr": "",
+    "en": "We have just eaten."
+   },
+   {
+    "t": "Ils viennent demain.",
+    "tr": "",
+    "en": "They are coming tomorrow."
+   },
+   {
+    "t": "Tu viens avec nous ?",
+    "tr": "",
+    "en": "Are you coming with us?"
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "q": "Elle ＿＿ d'arriver. (has just arrived)",
+    "options": [
+     "vient de",
+     "vient",
+     "viennent",
+     "vas"
+    ],
+    "a": 1,
+    "why": "**elle vient** + **d'arriver**."
+   },
+   {
+    "type": "choice",
+    "q": "Ils ＿＿ demain. (They are coming.)",
+    "options": [
+     "venons",
+     "viens",
+     "viennent",
+     "vient"
+    ],
+    "a": 2,
+    "why": "**ils viennent**."
+   },
+   {
+    "type": "choice",
+    "q": "«I have just eaten»:",
+    "options": [
+     "Je viens manger de.",
+     "J'ai venir manger.",
+     "Je viens de manger.",
+     "Je vais manger."
+    ],
+    "a": 2,
+    "why": "**venir de** + infinitive."
+   },
+   {
+    "type": "fill",
+    "q": "Nous ＿＿ de Paris. (We come from Paris.)",
+    "a": [
+     "venons"
+    ],
+    "why": "**nous venons**."
+   },
+   {
+    "type": "fill",
+    "q": "Tu ＿＿ avec nous ? (Are you coming?)",
+    "a": [
+     "viens"
+    ],
+    "why": "**tu viens**."
+   },
+   {
+    "type": "order",
+    "q": "Make: She has just arrived.",
+    "tokens": [
+     "Elle",
+     "vient",
+     "d'arriver"
+    ],
+    "a": [
+     "Elle",
+     "vient",
+     "d'arriver"
+    ],
+    "why": "**venir de** + infinitive."
+   }
+  ]
+ },
+ {
+  "id": "fr7-pc-avoir",
+  "lesson": 7,
+  "title": "Passé composé with avoir",
+  "summary": "J'ai mangé, tu as fini, il a attendu.",
+  "explain": "The **passé composé** is the everyday past tense: **avoir** (present) + **past participle**.\n\n| infinitive | participle | example |\n|---|---|---|\n| **-er** → **-é** | parler → **parlé** | **J'ai parlé.** |\n| **-ir** → **-i** | finir → **fini** | **Tu as fini.** |\n| **-re** → **-u** | attendre → **attendu** | **Il a attendu.** |\n\nFull pattern: **j'ai, tu as, il a, nous avons, vous avez, ils ont** + participle.\n\n**Hier, j'ai mangé au restaurant.** = Yesterday I ate at the restaurant.\n\nIt covers both English \"I ate\" and \"I have eaten\".\n\n**Pitfalls**\n- The participle **doesn't change** with the subject: **Nous avons mangé**, **Elles ont mangé**.\n- **-é** is pronounced like **-er**: *parlé* and *parler* sound the same.\n- Time words: **hier, la semaine dernière, déjà, ce matin**.",
+  "examples": [
+   {
+    "t": "Hier, j'ai mangé au restaurant.",
+    "tr": "",
+    "en": "Yesterday I ate at the restaurant."
+   },
+   {
+    "t": "Tu as fini ton travail ?",
+    "tr": "",
+    "en": "Have you finished your work?"
+   },
+   {
+    "t": "Nous avons attendu une heure.",
+    "tr": "",
+    "en": "We waited an hour."
+   },
+   {
+    "t": "Elle a parlé avec le médecin.",
+    "tr": "",
+    "en": "She talked to the doctor."
+   },
+   {
+    "t": "Ils ont acheté une voiture.",
+    "tr": "",
+    "en": "They bought a car."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "q": "J'＿＿ un film. (regarder)",
+    "options": [
+     "suis regardé",
+     "ai regardé",
+     "regardé",
+     "ai regarder"
+    ],
+    "a": 1,
+    "why": "**avoir** + **-é**."
+   },
+   {
+    "type": "choice",
+    "q": "Nous ＿＿ une heure. (attendre)",
+    "options": [
+     "attendons",
+     "sommes attendu",
+     "avons attendé",
+     "avons attendu"
+    ],
+    "a": 3,
+    "why": "**-re** verbs take **-u**."
+   },
+   {
+    "type": "choice",
+    "q": "Tu ＿＿ ton travail ? (finir)",
+    "options": [
+     "es fini",
+     "a fini",
+     "as fini",
+     "as finé"
+    ],
+    "a": 2,
+    "why": "**-ir** verbs take **-i**."
+   },
+   {
+    "type": "fill",
+    "q": "Elle a ＿＿ avec le médecin. (parler)",
+    "a": [
+     "parlé"
+    ],
+    "why": "Participle of **parler**: **parlé**."
+   },
+   {
+    "type": "fill",
+    "q": "Ils ont ＿＿ une voiture. (acheter)",
+    "a": [
+     "acheté"
+    ],
+    "why": "**acheté**."
+   },
+   {
+    "type": "order",
+    "q": "Make: Yesterday I ate at the restaurant.",
+    "tokens": [
+     "Hier",
+     "j'ai",
+     "mangé",
+     "au",
+     "restaurant"
+    ],
+    "a": [
+     "Hier",
+     "j'ai",
+     "mangé",
+     "au",
+     "restaurant"
+    ],
+    "why": "**j'ai** + **mangé**."
+   }
+  ]
+ },
+ {
+  "id": "fr7-participles",
+  "lesson": 7,
+  "title": "Irregular participles",
+  "summary": "avoir → eu, être → été, faire → fait, prendre → pris…",
+  "explain": "Many common verbs have an irregular past participle. Learn them as pairs.\n\n| infinitive | participle | |\n|---|---|---|\n| **avoir** | **eu** (u) | **J'ai eu froid.** |\n| **être** | **été** | **J'ai été malade.** |\n| **faire** | **fait** | **Il a fait ses devoirs.** |\n| **prendre** | **pris** | **Nous avons pris le bus.** |\n| **comprendre / apprendre** | **compris / appris** | **J'ai compris.** |\n| **voir** | **vu** | **Tu as vu ce film ?** |\n| **boire** | **bu** | **J'ai bu un café.** |\n| **lire** | **lu** | **Elle a lu un livre.** |\n| **écrire** | **écrit** | **J'ai écrit un e-mail.** |\n| **dire** | **dit** | **Il a dit non.** |\n| **mettre** | **mis** | **Elle a mis son manteau.** |\n| **pouvoir / vouloir** | **pu / voulu** | **Je n'ai pas pu venir.** |\n| **devoir / savoir** | **dû / su** | **J'ai dû partir.** |\n| **ouvrir** | **ouvert** | **Il a ouvert la porte.** |\n\n**Pitfalls**\n- **été** (*été* = summer too) is the participle of être, and **avoir** (not être) is used with it: **J'ai été**.\n- **Eu** is pronounced like **u** (*ü*).",
+  "examples": [
+   {
+    "t": "J'ai été malade.",
+    "tr": "",
+    "en": "I was ill."
+   },
+   {
+    "t": "Il a fait ses devoirs.",
+    "tr": "",
+    "en": "He did his homework."
+   },
+   {
+    "t": "Nous avons pris le bus.",
+    "tr": "",
+    "en": "We took the bus."
+   },
+   {
+    "t": "Tu as vu ce film ?",
+    "tr": "",
+    "en": "Did you see this film?"
+   },
+   {
+    "t": "Je n'ai pas pu venir.",
+    "tr": "",
+    "en": "I couldn't come."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "q": "Participle of **prendre**:",
+    "options": [
+     "pris",
+     "prendu",
+     "pré",
+     "prené"
+    ],
+    "a": 0,
+    "why": "**pris**."
+   },
+   {
+    "type": "choice",
+    "q": "Participle of **faire**:",
+    "options": [
+     "faisé",
+     "fais",
+     "fait",
+     "fé"
+    ],
+    "a": 2,
+    "why": "**fait**."
+   },
+   {
+    "type": "choice",
+    "q": "J'ai ＿＿ un café. (boire)",
+    "options": [
+     "boi",
+     "bou",
+     "bé",
+     "bu"
+    ],
+    "a": 3,
+    "why": "**bu**."
+   },
+   {
+    "type": "fill",
+    "q": "Il a ＿＿ la porte. (ouvrir)",
+    "a": [
+     "ouvert"
+    ],
+    "why": "**ouvert**."
+   },
+   {
+    "type": "fill",
+    "q": "J'ai ＿＿ un e-mail. (écrire)",
+    "a": [
+     "écrit"
+    ],
+    "why": "**écrit**."
+   },
+   {
+    "type": "order",
+    "q": "Make: I couldn't come.",
+    "tokens": [
+     "Je",
+     "n'ai",
+     "pas",
+     "pu",
+     "venir"
+    ],
+    "a": [
+     "Je",
+     "n'ai",
+     "pas",
+     "pu",
+     "venir"
+    ],
+    "why": "**ne … pas** wraps **ai**."
+   }
+  ]
+ },
+ {
+  "id": "fr7-pc-neg",
+  "lesson": 7,
+  "title": "Negation and questions in the past",
+  "summary": "Je n'ai pas mangé; as-tu mangé ?",
+  "explain": "In the passé composé, **ne … pas** wraps the **auxiliary** (avoir/être), not the participle.\n\n**J'ai mangé.** → **Je n'ai pas mangé.**\n**Il a parlé.** → **Il n'a pas parlé.**\n**Elle a fini.** → **Elle n'a jamais fini.**\n\nShort adverbs go between the auxiliary and the participle: **J'ai déjà mangé.** **Il a beaucoup travaillé.** **Nous avons bien dormi.** **Elle a trop mangé.**\n\nQuestions:\n- Intonation: **Tu as mangé ?**\n- **Est-ce que**: **Est-ce que tu as mangé ?**\n- Inversion (the auxiliary moves): **As-tu mangé ?** / **A-t-elle fini ?**\n\n**Pitfalls**\n- Not *je n'ai mangé pas*: **pas** comes right after the auxiliary.\n- **ne … personne** and **ne … que** go after the participle: **Je n'ai vu personne.**",
+  "examples": [
+   {
+    "t": "Je n'ai pas mangé.",
+    "tr": "",
+    "en": "I didn't eat."
+   },
+   {
+    "t": "Il n'a jamais fini.",
+    "tr": "",
+    "en": "He never finished."
+   },
+   {
+    "t": "Nous avons bien dormi.",
+    "tr": "",
+    "en": "We slept well."
+   },
+   {
+    "t": "As-tu déjà mangé ?",
+    "tr": "",
+    "en": "Have you eaten already?"
+   },
+   {
+    "t": "Je n'ai vu personne.",
+    "tr": "",
+    "en": "I saw nobody."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "q": "Which is correct?",
+    "options": [
+     "Je ne mangé pas ai.",
+     "Je n'ai pas mangé.",
+     "Je ai pas mangé.",
+     "Je n'ai mangé pas."
+    ],
+    "a": 1,
+    "why": "**ne … pas** wraps **ai**."
+   },
+   {
+    "type": "choice",
+    "q": "Which is correct?",
+    "options": [
+     "J'ai mangé déjà.",
+     "J'ai déjà mangé.",
+     "Déjà j'ai mangé.",
+     "J'ai déjà mange."
+    ],
+    "a": 1,
+    "why": "Short adverbs sit between auxiliary and participle."
+   },
+   {
+    "type": "choice",
+    "q": "Inversion: «Have you finished?»",
+    "options": [
+     "As-tu fini ?",
+     "Tu as-fini ?",
+     "Fini as-tu ?",
+     "As fini tu ?"
+    ],
+    "a": 0,
+    "why": "Inversion moves the auxiliary."
+   },
+   {
+    "type": "fill",
+    "q": "Il n'a ＿＿ fini. (never finished)",
+    "a": [
+     "jamais"
+    ],
+    "why": "**ne … jamais** wraps the auxiliary."
+   },
+   {
+    "type": "fill",
+    "q": "Nous avons ＿＿ dormi. (slept well)",
+    "a": [
+     "bien"
+    ],
+    "why": "**bien** between auxiliary and participle."
+   },
+   {
+    "type": "order",
+    "q": "Make: I didn't eat.",
+    "tokens": [
+     "Je",
+     "n'ai",
+     "pas",
+     "mangé"
+    ],
+    "a": [
+     "Je",
+     "n'ai",
+     "pas",
+     "mangé"
+    ],
+    "why": "**n'ai pas** + participle."
+   }
+  ]
+ },
+ {
+  "id": "fr7-depuis-il-y-a",
+  "lesson": 7,
+  "title": "Il y a, depuis, pendant",
+  "summary": "Time expressions: ago, since, for.",
+  "explain": "Four small words tell **when** and **how long**.\n\n| | | |\n|---|---|---|\n| **il y a** + time | ago | **Il est arrivé il y a deux jours.** |\n| **depuis** + time | for / since (still true) | **J'habite ici depuis 2020.** |\n| **pendant** + time | for (a finished period) | **J'ai travaillé pendant deux heures.** |\n| **dans** + time | in (future) | **Je pars dans cinq minutes.** |\n\nRelated: **il y a** also means \"there is / are\".\n\n- **Depuis** uses the **present** tense for something that continues: **J'étudie le français depuis un an.** (I've been studying French for a year.)\n- **Pendant** uses a past tense when the period is over: **Nous avons attendu pendant une heure.**\n\n**Pitfalls**\n- English \"for\" can be **depuis** or **pendant**: ask yourself whether it is still going on.\n- **il y a** (ago) goes before the time, not after: **il y a trois jours**.",
+  "examples": [
+   {
+    "t": "Il est arrivé il y a deux jours.",
+    "tr": "",
+    "en": "He arrived two days ago."
+   },
+   {
+    "t": "J'habite ici depuis 2020.",
+    "tr": "",
+    "en": "I've lived here since 2020."
+   },
+   {
+    "t": "J'ai travaillé pendant deux heures.",
+    "tr": "",
+    "en": "I worked for two hours."
+   },
+   {
+    "t": "Je pars dans cinq minutes.",
+    "tr": "",
+    "en": "I'm leaving in five minutes."
+   },
+   {
+    "t": "Elle apprend le français depuis un an.",
+    "tr": "",
+    "en": "She has been learning French for a year."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "q": "Il est parti ＿＿ trois jours. (three days ago)",
+    "options": [
+     "depuis",
+     "dans",
+     "pendant",
+     "il y a"
+    ],
+    "a": 3,
+    "why": "**il y a** + time = ago."
+   },
+   {
+    "type": "choice",
+    "q": "J'habite ici ＿＿ cinq ans. (for five years, still true)",
+    "options": [
+     "pendant",
+     "depuis",
+     "il y a",
+     "dans"
+    ],
+    "a": 1,
+    "why": "**depuis** + present = still going."
+   },
+   {
+    "type": "choice",
+    "q": "Nous avons attendu ＿＿ une heure.",
+    "options": [
+     "il y a",
+     "depuis",
+     "pendant",
+     "dans"
+    ],
+    "a": 2,
+    "why": "**pendant** for a finished period."
+   },
+   {
+    "type": "fill",
+    "q": "Je pars ＿＿ cinq minutes. (in five minutes)",
+    "a": [
+     "dans"
+    ],
+    "why": "**dans** + time = in (future)."
+   },
+   {
+    "type": "fill",
+    "q": "Il est arrivé ＿＿ deux jours. (ago)",
+    "a": [
+     "il y a"
+    ],
+    "why": "**il y a** + time."
+   },
+   {
+    "type": "order",
+    "q": "Make: I've lived here since 2020.",
+    "tokens": [
+     "J'habite",
+     "ici",
+     "depuis",
+     "2020"
+    ],
+    "a": [
+     "J'habite",
+     "ici",
+     "depuis",
+     "2020"
+    ],
+    "why": "**depuis** + present tense."
+   }
+  ]
+ },
+ {
+  "id": "fr8-pc-etre",
+  "lesson": 8,
+  "title": "Passé composé with être",
+  "summary": "Je suis allé, elle est partie: movement verbs take être.",
+  "explain": "A group of verbs forms the passé composé with **être**, not avoir. Most express **movement or change**.\n\n| | | participle |\n|---|---|---|\n| **aller** | to go | **allé** |\n| **venir** | to come | **venu** |\n| **arriver / partir** | to arrive / leave | **arrivé / parti** |\n| **entrer / sortir** | to enter / go out | **entré / sorti** |\n| **monter / descendre** | to go up / down | **monté / descendu** |\n| **rester** | to stay | **resté** |\n| **tomber** | to fall | **tombé** |\n| **naître / mourir** | to be born / die | **né / mort** |\n| **retourner / rentrer** | to return | **retourné / rentré** |\n\n**Je suis allé au cinéma.** = I went to the cinema. **Nous sommes arrivés à midi.**\n\nMemory aid: **DR MRS VANDERTRAMP** (the first letter of each verb).\n\n**Pitfalls**\n- All **reflexive verbs** also use être (next points).\n- A few of them use avoir when they have an object: **J'ai sorti la voiture.**, **J'ai monté les valises.**",
+  "examples": [
+   {
+    "t": "Je suis allé au cinéma.",
+    "tr": "",
+    "en": "I went to the cinema."
+   },
+   {
+    "t": "Nous sommes arrivés à midi.",
+    "tr": "",
+    "en": "We arrived at noon."
+   },
+   {
+    "t": "Elle est partie hier.",
+    "tr": "",
+    "en": "She left yesterday."
+   },
+   {
+    "t": "Ils sont restés à la maison.",
+    "tr": "",
+    "en": "They stayed at home."
+   },
+   {
+    "t": "Il est tombé.",
+    "tr": "",
+    "en": "He fell."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "q": "Je ＿＿ allé à Paris.",
+    "options": [
+     "êtes",
+     "ai",
+     "suis",
+     "es"
+    ],
+    "a": 2,
+    "why": "**aller** takes **être**."
+   },
+   {
+    "type": "choice",
+    "q": "Nous ＿＿ arrivés à midi.",
+    "options": [
+     "êtes",
+     "sommes",
+     "avons",
+     "sont"
+    ],
+    "a": 1,
+    "why": "**arriver** takes **être**."
+   },
+   {
+    "type": "choice",
+    "q": "Which verb uses avoir?",
+    "options": [
+     "tomber",
+     "arriver",
+     "manger",
+     "partir"
+    ],
+    "a": 2,
+    "why": "**manger** is not a movement verb: **j'ai mangé**."
+   },
+   {
+    "type": "fill",
+    "q": "Il ＿＿ tombé. (He fell.)",
+    "a": [
+     "est"
+    ],
+    "why": "**tomber** takes **être**."
+   },
+   {
+    "type": "fill",
+    "q": "Elles ＿＿ restées à la maison. (They stayed.)",
+    "a": [
+     "sont"
+    ],
+    "why": "**rester** takes **être**."
+   },
+   {
+    "type": "order",
+    "q": "Make: I went to the cinema.",
+    "tokens": [
+     "Je",
+     "suis",
+     "allé",
+     "au",
+     "cinéma"
+    ],
+    "a": [
+     "Je",
+     "suis",
+     "allé",
+     "au",
+     "cinéma"
+    ],
+    "why": "**suis** + **allé**."
+   }
+  ]
+ },
+ {
+  "id": "fr8-pc-agree",
+  "lesson": 8,
+  "title": "Agreement with être",
+  "summary": "The participle agrees with the subject: allé, allée, allés, allées.",
+  "explain": "With **être**, the past participle agrees like an adjective **with the subject**.\n\n| | masculine | feminine |\n|---|---|---|\n| singular | **allé** | **allée** |\n| plural | **allés** | **allées** |\n\n- **Paul est allé.** / **Marie est allée.**\n- **Les garçons sont partis.** / **Les filles sont parties.**\n- A mixed group takes the masculine plural: **Marie et Paul sont arrivés.**\n- **Je suis allé(e)**: say it as a man or as a woman; in writing the **-e** shows who is speaking.\n- **vous** can be singular or plural: **Vous êtes allé(e)(s)**.\n\nWith **avoir**, the participle doesn't agree with the subject: **Elle a mangé**.\n\n**Pitfalls**\n- Agreement is silent for **-é / -ée / -és / -ées** (*allé* = *allée* = *allés*), but audible for **partie** vs **parti** (puh-TEE vs par-TEE).\n- **Il est parti / Elle est partie**: *parti* and *partie* are different in speech.",
+  "examples": [
+   {
+    "t": "Marie est allée au marché.",
+    "tr": "",
+    "en": "Marie went to the market."
+   },
+   {
+    "t": "Les filles sont parties.",
+    "tr": "",
+    "en": "The girls left."
+   },
+   {
+    "t": "Marie et Paul sont arrivés.",
+    "tr": "",
+    "en": "Marie and Paul arrived."
+   },
+   {
+    "t": "Je suis allée à la plage.",
+    "tr": "",
+    "en": "I went to the beach (a woman speaking)."
+   },
+   {
+    "t": "Elle a mangé.",
+    "tr": "",
+    "en": "She ate."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "q": "Marie est ＿＿ à Paris. (aller)",
+    "options": [
+     "allés",
+     "allé",
+     "allées",
+     "allée"
+    ],
+    "a": 3,
+    "why": "Feminine singular: **-e**."
+   },
+   {
+    "type": "choice",
+    "q": "Les garçons sont ＿＿. (partir)",
+    "options": [
+     "partis",
+     "partie",
+     "parties",
+     "parti"
+    ],
+    "a": 0,
+    "why": "Masculine plural: **-s**."
+   },
+   {
+    "type": "choice",
+    "q": "Marie et Paul sont ＿＿. (arriver)",
+    "options": [
+     "arrivées",
+     "arrivée",
+     "arrivés",
+     "arrivé"
+    ],
+    "a": 2,
+    "why": "Mixed group = masculine plural."
+   },
+   {
+    "type": "fill",
+    "q": "Les filles sont ＿＿. (partir)",
+    "a": [
+     "parties"
+    ],
+    "why": "Feminine plural: **parties**."
+   },
+   {
+    "type": "fill",
+    "q": "Elle est ＿＿ hier. (arriver)",
+    "a": [
+     "arrivée"
+    ],
+    "why": "Feminine singular: **arrivée**."
+   },
+   {
+    "type": "order",
+    "q": "Make: Marie went to the market.",
+    "tokens": [
+     "Marie",
+     "est",
+     "allée",
+     "au",
+     "marché"
+    ],
+    "a": [
+     "Marie",
+     "est",
+     "allée",
+     "au",
+     "marché"
+    ],
+    "why": "**allée** agrees with Marie."
+   }
+  ]
+ },
+ {
+  "id": "fr8-reflexive",
+  "lesson": 8,
+  "title": "Reflexive verbs",
+  "summary": "Se lever, s'appeler, se coucher: me, te, se, nous, vous, se.",
+  "explain": "Reflexive verbs include a pronoun that refers back to the subject.\n\n| | se lever (to get up) |\n|---|---|\n| je | **me lève** |\n| tu | **te lèves** |\n| il / elle / on | **se lève** |\n| nous | **nous levons** |\n| vous | **vous levez** |\n| ils / elles | **se lèvent** |\n\n- **me, te, se** become **m', t', s'** before a vowel: **je m'appelle, il s'habille**.\n- Common ones: **s'appeler, se lever, se coucher, se réveiller, se laver, s'habiller, se promener, s'asseoir, s'amuser**.\n- Negation wraps the pronoun + verb: **Je ne me lève pas tôt.**\n- Questions: **Tu te lèves à quelle heure ?**\n- With an infinitive, the pronoun matches the subject: **Je vais me coucher.** **Tu vas te lever.**\n\n**Pitfalls**\n- **Je lève la main** (I raise my hand) is not reflexive; **je me lève** = I get up.\n- **Se laver les mains**: the body part takes **les / la**, not *mes*.",
+  "examples": [
+   {
+    "t": "Je m'appelle Julie.",
+    "tr": "",
+    "en": "My name is Julie."
+   },
+   {
+    "t": "Il se lève à sept heures.",
+    "tr": "",
+    "en": "He gets up at seven."
+   },
+   {
+    "t": "Nous nous couchons tard.",
+    "tr": "",
+    "en": "We go to bed late."
+   },
+   {
+    "t": "Elles se promènent dans le parc.",
+    "tr": "",
+    "en": "They are walking in the park."
+   },
+   {
+    "t": "Je vais me coucher.",
+    "tr": "",
+    "en": "I'm going to bed."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "q": "Elle ＿＿ lève à sept heures.",
+    "options": [
+     "me",
+     "te",
+     "s'",
+     "se"
+    ],
+    "a": 3,
+    "why": "**elle** → **se**."
+   },
+   {
+    "type": "choice",
+    "q": "Nous ＿＿ couchons tard.",
+    "options": [
+     "me",
+     "nous",
+     "vous",
+     "se"
+    ],
+    "a": 1,
+    "why": "**nous** → **nous**."
+   },
+   {
+    "type": "choice",
+    "q": "Je ＿＿ appelle Paul.",
+    "options": [
+     "se",
+     "t'",
+     "m'",
+     "me"
+    ],
+    "a": 2,
+    "why": "**me** → **m'** before a vowel."
+   },
+   {
+    "type": "fill",
+    "q": "Tu ＿＿ lèves tôt ? (You get up early?)",
+    "a": [
+     "te"
+    ],
+    "why": "**tu** → **te**."
+   },
+   {
+    "type": "fill",
+    "q": "Ils ＿＿ promènent. (They stroll.)",
+    "a": [
+     "se"
+    ],
+    "why": "**ils** → **se**."
+   },
+   {
+    "type": "order",
+    "q": "Make: I'm going to bed.",
+    "tokens": [
+     "Je",
+     "vais",
+     "me",
+     "coucher"
+    ],
+    "a": [
+     "Je",
+     "vais",
+     "me",
+     "coucher"
+    ],
+    "why": "The pronoun stays with the infinitive: **me coucher**."
+   }
+  ]
+ },
+ {
+  "id": "fr8-reflexive-pc",
+  "lesson": 8,
+  "title": "Reflexive verbs in the past",
+  "summary": "Je me suis levé(e): always être.",
+  "explain": "Reflexive verbs always use **être** in the passé composé. The pronoun goes before **être**.\n\n**Je me suis levé(e).** = I got up.\n**Tu t'es couché(e).** · **Elle s'est promenée.** · **Nous nous sommes amusés.**\n\n- The participle usually **agrees with the subject**: **Elle s'est levée.** / **Ils se sont couchés.**\n- Negation wraps pronoun + être: **Je ne me suis pas levé(e).**\n- No agreement when a body part follows: **Elle s'est lavé les mains.** (the **mains** is the object)\n- **Je me suis couché tard.** = I went to bed late.\n\n**Pitfalls**\n- Don't use avoir: *je me ai levé* is wrong.\n- **s'est** sounds like **sé**.",
+  "examples": [
+   {
+    "t": "Je me suis levé à sept heures.",
+    "tr": "",
+    "en": "I got up at seven."
+   },
+   {
+    "t": "Elle s'est promenée.",
+    "tr": "",
+    "en": "She went for a walk."
+   },
+   {
+    "t": "Nous nous sommes bien amusés.",
+    "tr": "",
+    "en": "We had a good time."
+   },
+   {
+    "t": "Je ne me suis pas couché tôt.",
+    "tr": "",
+    "en": "I didn't go to bed early."
+   },
+   {
+    "t": "Elle s'est lavé les mains.",
+    "tr": "",
+    "en": "She washed her hands."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "q": "Elle ＿＿ levée tard.",
+    "options": [
+     "se est",
+     "s'est",
+     "est",
+     "s'a"
+    ],
+    "a": 1,
+    "why": "**elle s'est levée**."
+   },
+   {
+    "type": "choice",
+    "q": "Nous nous ＿＿ amusés.",
+    "options": [
+     "sommes",
+     "sont",
+     "avons",
+     "êtes"
+    ],
+    "a": 0,
+    "why": "Reflexive verbs take **être**."
+   },
+   {
+    "type": "choice",
+    "q": "Which is correct?",
+    "options": [
+     "Elle se est levé.",
+     "Elle est levée se.",
+     "Elle s'est levée.",
+     "Elle s'a levée."
+    ],
+    "a": 2,
+    "why": "**s'est** + agreeing participle."
+   },
+   {
+    "type": "fill",
+    "q": "Je ne me suis ＿＿ couché tôt. (didn't)",
+    "a": [
+     "pas"
+    ],
+    "why": "**ne** + pronoun + être + **pas**."
+   },
+   {
+    "type": "fill",
+    "q": "Ils se sont ＿＿. (got up; lever, masc. pl.)",
+    "a": [
+     "levés"
+    ],
+    "why": "Masculine plural: **-s**."
+   },
+   {
+    "type": "order",
+    "q": "Make: We had a good time.",
+    "tokens": [
+     "Nous",
+     "nous",
+     "sommes",
+     "bien",
+     "amusés"
+    ],
+    "a": [
+     "Nous",
+     "nous",
+     "sommes",
+     "bien",
+     "amusés"
+    ],
+    "why": "**nous nous sommes** + participle."
+   }
+  ]
+ },
+ {
+  "id": "fr9-imparfait-form",
+  "lesson": 9,
+  "title": "The imparfait",
+  "summary": "Take the nous form of the present, drop -ons, add -ais, -ais, -ait, -ions, -iez, -aient.",
+  "explain": "The **imparfait** is the second past tense. To form it:\n\n1. Take the **nous** form of the present: **nous parlons**.\n2. Drop **-ons**: **parl-**.\n3. Add the endings **-ais, -ais, -ait, -ions, -iez, -aient**.\n\n| | parler | finir | prendre |\n|---|---|---|---|\n| je | **parlais** | **finissais** | **prenais** |\n| tu | **parlais** | **finissais** | **prenais** |\n| il / elle | **parlait** | **finissait** | **prenait** |\n| nous | **parlions** | **finissions** | **prenions** |\n| vous | **parliez** | **finissiez** | **preniez** |\n| ils / elles | **parlaient** | **finissaient** | **prenaient** |\n\n**Être** is the one exception to the rule: stem **ét-**: **j'étais, tu étais, il était, nous étions, vous étiez, ils étaient**.\n\nSpelling: **manger → je mangeais** (keeps the **e**), **commencer → je commençais**.\n\n**Pitfalls**\n- **-ais, -ait, -aient** sound the same (*eh*); only **-ions** and **-iez** differ.\n- **Il faisait** (faire → *faisons* → *fais-*), **il avait** (avoir).",
+  "examples": [
+   {
+    "t": "J'étais fatigué.",
+    "tr": "",
+    "en": "I was tired."
+   },
+   {
+    "t": "Il faisait beau.",
+    "tr": "",
+    "en": "The weather was nice."
+   },
+   {
+    "t": "Nous parlions français.",
+    "tr": "",
+    "en": "We used to speak French."
+   },
+   {
+    "t": "Elle avait douze ans.",
+    "tr": "",
+    "en": "She was twelve."
+   },
+   {
+    "t": "Ils mangeaient à midi.",
+    "tr": "",
+    "en": "They used to eat at noon."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "q": "Nous ＿＿ à Paris. (habiter, imparfait)",
+    "options": [
+     "habitions",
+     "habitons",
+     "habitiez",
+     "habitaient"
+    ],
+    "a": 0,
+    "why": "Stem **habit-** + **-ions**."
+   },
+   {
+    "type": "choice",
+    "q": "Il ＿＿ beau. (faire, imparfait)",
+    "options": [
+     "fait",
+     "faisait",
+     "faisaient",
+     "faisais"
+    ],
+    "a": 1,
+    "why": "**nous faisons** → **fais-** + **-ait**."
+   },
+   {
+    "type": "choice",
+    "q": "J'＿＿ fatigué. (être, imparfait)",
+    "options": [
+     "étions",
+     "suis",
+     "était",
+     "étais"
+    ],
+    "a": 3,
+    "why": "**être** stem **ét-**."
+   },
+   {
+    "type": "fill",
+    "q": "Ils ＿＿ à midi. (manger, imparfait)",
+    "a": [
+     "mangeaient"
+    ],
+    "why": "**mangeaient** keeps the **e**."
+   },
+   {
+    "type": "fill",
+    "q": "Vous ＿＿ français ? (parler, imparfait)",
+    "a": [
+     "parliez"
+    ],
+    "why": "**-iez** for **vous**."
+   },
+   {
+    "type": "order",
+    "q": "Make: I was tired.",
+    "tokens": [
+     "J'étais",
+     "fatigué"
+    ],
+    "a": [
+     "J'étais",
+     "fatigué"
+    ],
+    "why": "**j'étais**."
+   }
+  ]
+ },
+ {
+  "id": "fr9-imparfait-use",
+  "lesson": 9,
+  "title": "When to use the imparfait",
+  "summary": "Descriptions, habits and background in the past.",
+  "explain": "The imparfait describes **how things were**, not what **happened**.\n\nUse it for:\n\n- **Habits in the past**: **Quand j'étais petit, je jouais au foot tous les jours.**\n- **Descriptions and states**: **Il faisait beau. Elle avait les cheveux longs. J'étais fatigué.**\n- **Background** to an event: **Il pleuvait quand je suis sorti.**\n- Politeness and wishes: **Je voulais un renseignement.**\n\nTime words that go with it: **souvent, toujours, chaque jour, d'habitude, tous les jours, autrefois**.\n\nCompare:\n- **Hier, j'ai mangé au restaurant.** (one event)\n- **Quand j'étais jeune, je mangeais au restaurant.** (a habit)\n\n**Pitfalls**\n- English \"was / used to / would\" often = imparfait.\n- Don't use the imparfait for a **single, finished event**.",
+  "examples": [
+   {
+    "t": "Quand j'étais petit, je jouais au foot.",
+    "tr": "",
+    "en": "When I was little, I played football."
+   },
+   {
+    "t": "Il faisait beau.",
+    "tr": "",
+    "en": "The weather was nice."
+   },
+   {
+    "t": "Elle avait les cheveux longs.",
+    "tr": "",
+    "en": "She had long hair."
+   },
+   {
+    "t": "Il pleuvait quand je suis sorti.",
+    "tr": "",
+    "en": "It was raining when I went out."
+   },
+   {
+    "t": "Nous allions souvent à la plage.",
+    "tr": "",
+    "en": "We often went to the beach."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "q": "Which is a habit?",
+    "options": [
+     "J'ai mangé hier.",
+     "Il est arrivé.",
+     "Je suis parti.",
+     "Je mangeais souvent là."
+    ],
+    "a": 3,
+    "why": "**souvent** signals a habit."
+   },
+   {
+    "type": "choice",
+    "q": "Il ＿＿ beau quand je suis parti.",
+    "options": [
+     "fait",
+     "faisait",
+     "fera",
+     "a fait"
+    ],
+    "a": 1,
+    "why": "Background weather: **imparfait**."
+   },
+   {
+    "type": "choice",
+    "q": "Quand j'＿＿ petit, je jouais. (être)",
+    "options": [
+     "serai",
+     "suis",
+     "ai été",
+     "étais"
+    ],
+    "a": 3,
+    "why": "A state in the past: **imparfait**."
+   },
+   {
+    "type": "fill",
+    "q": "Nous ＿＿ souvent à la plage. (aller, imparfait)",
+    "a": [
+     "allions"
+    ],
+    "why": "**nous allons** → **all-** + **-ions**."
+   },
+   {
+    "type": "fill",
+    "q": "Elle ＿＿ douze ans. (avoir, imparfait)",
+    "a": [
+     "avait"
+    ],
+    "why": "**elle avait**."
+   },
+   {
+    "type": "order",
+    "q": "Make: When I was little, I played football.",
+    "tokens": [
+     "Quand",
+     "j'étais",
+     "petit,",
+     "je",
+     "jouais",
+     "au",
+     "foot"
+    ],
+    "a": [
+     "Quand",
+     "j'étais",
+     "petit,",
+     "je",
+     "jouais",
+     "au",
+     "foot"
+    ],
+    "why": "**étais** for the state, **jouais** for the habit."
+   }
+  ]
+ },
+ {
+  "id": "fr9-pc-vs-imp",
+  "lesson": 9,
+  "title": "Passé composé or imparfait?",
+  "summary": "One event interrupts a background: Je lisais quand il est arrivé.",
+  "explain": "Both tenses often appear in the same sentence.\n\n| | passé composé | imparfait |\n|---|---|---|\n| role | the **event** (what happened) | the **background** (how it was) |\n| action | finished, one time | ongoing, repeated |\n| time | **hier, ce matin, soudain, un jour** | **souvent, toujours, chaque jour** |\n\n**Je lisais** (background) **quand il est arrivé** (event). = I was reading when he arrived.\n**Il pleuvait** (background) **et nous sommes restés à la maison** (event).\n\nTypical pairs:\n- **Il était fatigué, donc il est allé au lit.**\n- **Je dormais quand le téléphone a sonné.**\n- **Quand elle avait douze ans, elle a déménagé.**\n\n**Pitfalls**\n- **soudain / tout à coup** (suddenly) go with the passé composé.\n- State verbs (être, avoir, savoir, vouloir) are often in the imparfait, but with a clear boundary they can use the passé composé: **J'ai eu peur.**",
+  "examples": [
+   {
+    "t": "Je lisais quand il est arrivé.",
+    "tr": "",
+    "en": "I was reading when he arrived."
+   },
+   {
+    "t": "Il pleuvait, donc nous sommes restés.",
+    "tr": "",
+    "en": "It was raining, so we stayed."
+   },
+   {
+    "t": "Je dormais quand le téléphone a sonné.",
+    "tr": "",
+    "en": "I was sleeping when the phone rang."
+   },
+   {
+    "t": "Il était fatigué, donc il est allé au lit.",
+    "tr": "",
+    "en": "He was tired, so he went to bed."
+   },
+   {
+    "t": "Soudain, la porte s'est ouverte.",
+    "tr": "",
+    "en": "Suddenly the door opened."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "q": "Je ＿＿ quand le téléphone a sonné. (dormir)",
+    "options": [
+     "ai dormi",
+     "dormirai",
+     "dors",
+     "dormais"
+    ],
+    "a": 3,
+    "why": "Background: **imparfait**."
+   },
+   {
+    "type": "choice",
+    "q": "Soudain, il ＿＿ la porte. (ouvrir)",
+    "options": [
+     "ouvre",
+     "ouvrira",
+     "a ouvert",
+     "ouvrait"
+    ],
+    "a": 2,
+    "why": "**soudain** + one event: **passé composé**."
+   },
+   {
+    "type": "choice",
+    "q": "Il ＿＿ froid, donc j'ai pris mon manteau. (faire)",
+    "options": [
+     "fait",
+     "a fait",
+     "fera",
+     "faisait"
+    ],
+    "a": 3,
+    "why": "Weather background: **imparfait**."
+   },
+   {
+    "type": "fill",
+    "q": "Hier, nous ＿＿ au cinéma. (aller, passé composé)",
+    "a": [
+     "sommes allés",
+     "sommes allées"
+    ],
+    "why": "A single event: **nous sommes allés**."
+   },
+   {
+    "type": "fill",
+    "q": "Quand j'＿＿ jeune, je jouais. (être)",
+    "a": [
+     "étais"
+    ],
+    "why": "State: **imparfait**."
+   },
+   {
+    "type": "order",
+    "q": "Make: I was reading when he arrived.",
+    "tokens": [
+     "Je",
+     "lisais",
+     "quand",
+     "il",
+     "est",
+     "arrivé"
+    ],
+    "a": [
+     "Je",
+     "lisais",
+     "quand",
+     "il",
+     "est",
+     "arrivé"
+    ],
+    "why": "**lisais** (background) + **est arrivé** (event)."
+   }
+  ]
+ },
+ {
+  "id": "fr9-imperative",
+  "lesson": 9,
+  "title": "Giving orders: the imperative",
+  "summary": "Parle ! Parlons ! Parlez ! No subject, no -s for -er verbs.",
+  "explain": "The **imperative** uses the **tu, nous, vous** forms **without the subject**.\n\n| | parler | finir | prendre |\n|---|---|---|---|\n| tu | **Parle !** | **Finis !** | **Prends !** |\n| nous | **Parlons !** | **Finissons !** | **Prenons !** |\n| vous | **Parlez !** | **Finissez !** | **Prenez !** |\n\n- For **-er** verbs the **tu** form drops the **-s**: **tu parles → Parle !**\n- Irregular: **être → sois, soyons, soyez**; **avoir → aie, ayons, ayez**; **savoir → sache**.\n- Negative: **ne … pas** wraps the verb: **Ne parle pas !** **Ne partez pas !**\n- Politeness: add **s'il te plaît / s'il vous plaît**.\n- **Nous** form = \"let's\": **Allons-y !** (Let's go!)\n\n**Pitfalls**\n- **Va** (not *vas*) but **vas-y** (with the s): **Vas-y !**\n- Reflexive: **Lève-toi !** (affirmative), **Ne te lève pas !** (negative).",
+  "examples": [
+   {
+    "t": "Parle plus lentement, s'il te plaît.",
+    "tr": "",
+    "en": "Speak more slowly, please."
+   },
+   {
+    "t": "Prenez le bus.",
+    "tr": "",
+    "en": "Take the bus."
+   },
+   {
+    "t": "Allons-y !",
+    "tr": "",
+    "en": "Let's go!"
+   },
+   {
+    "t": "Ne partez pas !",
+    "tr": "",
+    "en": "Don't leave!"
+   },
+   {
+    "t": "Sois gentil.",
+    "tr": "",
+    "en": "Be nice."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "q": "Imperative of **tu parles**:",
+    "options": [
+     "Tu parle !",
+     "Parles !",
+     "Parlons !",
+     "Parle !"
+    ],
+    "a": 3,
+    "why": "**-er** verbs drop **-s**."
+   },
+   {
+    "type": "choice",
+    "q": "«Let's go!»",
+    "options": [
+     "Allez-y !",
+     "Allons-y !",
+     "Allons !",
+     "Va-y !"
+    ],
+    "a": 1,
+    "why": "**nous** form: **allons**."
+   },
+   {
+    "type": "choice",
+    "q": "«Don't leave!» (vous)",
+    "options": [
+     "Ne partez pas !",
+     "Pas partez !",
+     "Partez ne pas !",
+     "Ne pas partez !"
+    ],
+    "a": 0,
+    "why": "**ne … pas** wraps the verb."
+   },
+   {
+    "type": "fill",
+    "q": "＿＿ le bus, s'il vous plaît. (prendre, vous)",
+    "a": [
+     "Prenez",
+     "prenez"
+    ],
+    "why": "**vous prenez** → **Prenez !**"
+   },
+   {
+    "type": "fill",
+    "q": "＿＿ gentil ! (être, tu)",
+    "a": [
+     "Sois",
+     "sois"
+    ],
+    "why": "**être** imperative: **sois**."
+   },
+   {
+    "type": "order",
+    "q": "Make: Take the bus. (tu)",
+    "tokens": [
+     "Prends",
+     "le",
+     "bus"
+    ],
+    "a": [
+     "Prends",
+     "le",
+     "bus"
+    ],
+    "why": "**tu prends** → **Prends !**"
+   }
+  ]
+ },
+ {
+  "id": "fr10-direct-obj",
+  "lesson": 10,
+  "title": "Object pronouns: le, la, les",
+  "summary": "Replace a thing or person with le / la / les, before the verb.",
+  "explain": "A **direct object pronoun** replaces a noun that answers *what?* or *whom?*.\n\n| | | |\n|---|---|---|\n| **me / m'** | me | **Il me regarde.** |\n| **te / t'** | you | **Je te vois.** |\n| **le / l'** | him / it (m) | **Je le mange.** |\n| **la / l'** | her / it (f) | **Je la connais.** |\n| **nous** | us | **Il nous aide.** |\n| **vous** | you | **Je vous écoute.** |\n| **les** | them | **Je les aime.** |\n\n- It goes **right before the verb**: **Tu regardes le film ? → Tu le regardes ?**\n- **Negation wraps both**: **Je ne le regarde pas.**\n- With an infinitive, it goes before the infinitive: **Je veux le voir.**\n- Imperative (affirmative) puts it **after**, with a hyphen: **Regarde-le !** But **Ne le regarde pas !**\n\n**Pitfalls**\n- In the passé composé, it goes before the auxiliary, and the participle agrees with it: **Je l'ai vue** (a woman).\n- Don't put it after the verb as in English: *je regarde le*.",
+  "examples": [
+   {
+    "t": "Tu aimes ce film ? — Oui, je l'aime.",
+    "tr": "",
+    "en": "Do you like this film? — Yes, I like it."
+   },
+   {
+    "t": "Je les vois.",
+    "tr": "",
+    "en": "I see them."
+   },
+   {
+    "t": "Elle ne me connaît pas.",
+    "tr": "",
+    "en": "She doesn't know me."
+   },
+   {
+    "t": "Je veux la voir.",
+    "tr": "",
+    "en": "I want to see her."
+   },
+   {
+    "t": "Regarde-le !",
+    "tr": "",
+    "en": "Look at him!"
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "q": "Je regarde le film. → Je ＿＿ regarde.",
+    "options": [
+     "le",
+     "lui",
+     "les",
+     "la"
+    ],
+    "a": 0,
+    "why": "**film** is masculine: **le**."
+   },
+   {
+    "type": "choice",
+    "q": "Tu connais Marie ? — Oui, je ＿＿ connais.",
+    "options": [
+     "les",
+     "la",
+     "lui",
+     "le"
+    ],
+    "a": 1,
+    "why": "Marie is feminine: **la**."
+   },
+   {
+    "type": "choice",
+    "q": "Je vois les enfants. → Je ＿＿ vois.",
+    "options": [
+     "la",
+     "le",
+     "les",
+     "leur"
+    ],
+    "a": 2,
+    "why": "Plural: **les**."
+   },
+   {
+    "type": "fill",
+    "q": "Je ne ＿＿ vois pas. (him)",
+    "a": [
+     "le"
+    ],
+    "why": "**ne** + pronoun + verb + **pas**."
+   },
+   {
+    "type": "fill",
+    "q": "Je veux ＿＿ voir. (her)",
+    "a": [
+     "la"
+    ],
+    "why": "The pronoun goes before the infinitive."
+   },
+   {
+    "type": "order",
+    "q": "Make: I see them.",
+    "tokens": [
+     "Je",
+     "les",
+     "vois"
+    ],
+    "a": [
+     "Je",
+     "les",
+     "vois"
+    ],
+    "why": "The pronoun goes before the verb."
+   }
+  ]
+ },
+ {
+  "id": "fr10-indirect-obj",
+  "lesson": 10,
+  "title": "Lui, leur: to him, to them",
+  "summary": "Indirect objects: to whom? Je lui parle.",
+  "explain": "An **indirect object pronoun** replaces **à + person**.\n\n| | |\n|---|---|\n| **me / m'** | to me |\n| **te / t'** | to you |\n| **lui** | to him / to her |\n| **nous** | to us |\n| **vous** | to you |\n| **leur** | to them |\n\n**Je parle à Marie.** → **Je lui parle.**\n**Je donne le livre à mes parents.** → **Je leur donne le livre.**\n**Il téléphone à son ami.** → **Il lui téléphone.**\n\nCommon verbs that take **à + person**: **parler à, donner à, dire à, téléphoner à, écrire à, répondre à, demander à**.\n\n- Position: before the verb, as for direct objects: **Je ne lui parle pas.**\n- Imperative (affirmative): **Donne-lui le livre.**\n\n**Pitfalls**\n- **lui** can be \"to him\" or \"to her\": the verb doesn't show the gender.\n- **Regarder / attendre / chercher / écouter** take a direct object in French (no à): **Je l'écoute.**",
+  "examples": [
+   {
+    "t": "Je parle à Marie. → Je lui parle.",
+    "tr": "",
+    "en": "I talk to Marie. → I talk to her."
+   },
+   {
+    "t": "Je leur donne le livre.",
+    "tr": "",
+    "en": "I give them the book."
+   },
+   {
+    "t": "Il me téléphone souvent.",
+    "tr": "",
+    "en": "He calls me often."
+   },
+   {
+    "t": "Nous lui écrivons.",
+    "tr": "",
+    "en": "We write to him."
+   },
+   {
+    "t": "Elle ne leur répond pas.",
+    "tr": "",
+    "en": "She doesn't answer them."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "q": "Je parle à Paul. → Je ＿＿ parle.",
+    "options": [
+     "leur",
+     "lui",
+     "le",
+     "l'"
+    ],
+    "a": 1,
+    "why": "**à + person (singular)** → **lui**."
+   },
+   {
+    "type": "choice",
+    "q": "Je donne un cadeau à mes amis. → Je ＿＿ donne un cadeau.",
+    "options": [
+     "lui",
+     "leur",
+     "eux",
+     "les"
+    ],
+    "a": 1,
+    "why": "**à + plural person** → **leur**."
+   },
+   {
+    "type": "choice",
+    "q": "Which verb takes a direct object (no à)?",
+    "options": [
+     "écouter",
+     "répondre",
+     "téléphoner",
+     "parler"
+    ],
+    "a": 0,
+    "why": "**écouter quelqu'un** has no preposition."
+   },
+   {
+    "type": "fill",
+    "q": "Il ＿＿ téléphone souvent. (to me)",
+    "a": [
+     "me",
+     "m'"
+    ],
+    "why": "**me / m'**."
+   },
+   {
+    "type": "fill",
+    "q": "Nous ＿＿ écrivons. (to him / her)",
+    "a": [
+     "lui"
+    ],
+    "why": "**lui**."
+   },
+   {
+    "type": "order",
+    "q": "Make: I give them the book.",
+    "tokens": [
+     "Je",
+     "leur",
+     "donne",
+     "le",
+     "livre"
+    ],
+    "a": [
+     "Je",
+     "leur",
+     "donne",
+     "le",
+     "livre"
+    ],
+    "why": "**leur** before the verb."
+   }
+  ]
+ },
+ {
+  "id": "fr10-y",
+  "lesson": 10,
+  "title": "The pronoun y",
+  "summary": "Y replaces à / dans / en + a place or a thing.",
+  "explain": "**Y** replaces **a place** (à, dans, sur, chez + noun) or **à + a thing**.\n\n- **Tu vas à Paris ? — Oui, j'y vais.** (I'm going there.)\n- **Il est au bureau ? — Oui, il y est.**\n- **Vous pensez à votre voyage ? — Oui, j'y pense.**\n\nIt goes **before the verb**: **J'y vais, nous y allons, tu n'y vas pas.**\n\n- Passé composé: **J'y suis allé.** (before the auxiliary)\n- Infinitive: **Je veux y aller.**\n- Imperative (affirmative): **Vas-y !** (note the **s**); **Allons-y !**\n- **Il y a** is a fixed phrase: here **y** isn't replaced.\n\n**Pitfalls**\n- Don't use **y** for people: **à Marie → lui**, not *y*.\n- **y** can't be dropped: **J'y vais**, never *je vais*.",
+  "examples": [
+   {
+    "t": "Tu vas à Paris ? — Oui, j'y vais.",
+    "tr": "",
+    "en": "Are you going to Paris? — Yes, I'm going there."
+   },
+   {
+    "t": "Nous y sommes allés hier.",
+    "tr": "",
+    "en": "We went there yesterday."
+   },
+   {
+    "t": "Il n'y est pas.",
+    "tr": "",
+    "en": "He isn't there."
+   },
+   {
+    "t": "Je veux y aller.",
+    "tr": "",
+    "en": "I want to go there."
+   },
+   {
+    "t": "Vas-y !",
+    "tr": "",
+    "en": "Go ahead!"
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "q": "Tu vas au marché ? — Oui, ＿＿ vais.",
+    "options": [
+     "j'en",
+     "je le",
+     "je lui",
+     "j'y"
+    ],
+    "a": 3,
+    "why": "**y** replaces a place: **j'y vais**."
+   },
+   {
+    "type": "choice",
+    "q": "Nous ＿＿ sommes allés hier.",
+    "options": [
+     "en",
+     "y",
+     "lui",
+     "les"
+    ],
+    "a": 1,
+    "why": "**y** goes before the auxiliary."
+   },
+   {
+    "type": "choice",
+    "q": "Which replaces a person?",
+    "options": [
+     "y",
+     "en",
+     "lui",
+     "il"
+    ],
+    "a": 2,
+    "why": "For a person after à, use **lui / leur**."
+   },
+   {
+    "type": "fill",
+    "q": "Il n'＿＿ est pas. (He is not there.)",
+    "a": [
+     "y"
+    ],
+    "why": "**y** before the verb."
+   },
+   {
+    "type": "fill",
+    "q": "＿＿-y ! (Go there!)",
+    "a": [
+     "Vas",
+     "vas"
+    ],
+    "why": "**Vas-y** keeps the **s** before **y**."
+   },
+   {
+    "type": "order",
+    "q": "Make: I'm going there.",
+    "tokens": [
+     "J'y",
+     "vais"
+    ],
+    "a": [
+     "J'y",
+     "vais"
+    ],
+    "why": "**y** before the verb."
+   }
+  ]
+ },
+ {
+  "id": "fr10-en",
+  "lesson": 10,
+  "title": "The pronoun en",
+  "summary": "En replaces du / de la / des + noun, and quantities.",
+  "explain": "**En** replaces **de + noun**: it means \"some / of it / of them\".\n\n- **Tu veux du pain ? — Oui, j'en veux.** (Yes, I want some.)\n- **Tu as des frères ? — Oui, j'en ai deux.** (I have two.)\n- **Tu manges de la viande ? — Non, je n'en mange pas.**\n- **Il revient de Paris ? — Oui, il en revient.** (from there)\n\nWith a number or quantity, keep it after the verb: **J'en ai trois. J'en mange beaucoup. Il en a un peu.**\n\nPosition: before the verb (like all object pronouns): **Je n'en veux pas. Je vais en acheter. Il en a pris.**\n\n**Pitfalls**\n- **en** can't be dropped: **J'ai trois frères → J'en ai trois.**\n- **en** + **y** can appear together: **Il y en a.** = There is some / there are some.\n- With a person after **de**, use **de lui / d'elle**, not **en**.",
+  "examples": [
+   {
+    "t": "Tu veux du pain ? — Oui, j'en veux.",
+    "tr": "",
+    "en": "Do you want some bread? — Yes, I want some."
+   },
+   {
+    "t": "J'en ai deux.",
+    "tr": "",
+    "en": "I have two (of them)."
+   },
+   {
+    "t": "Je n'en mange pas.",
+    "tr": "",
+    "en": "I don't eat any."
+   },
+   {
+    "t": "Il y en a beaucoup.",
+    "tr": "",
+    "en": "There are lots."
+   },
+   {
+    "t": "Elle en a acheté trois.",
+    "tr": "",
+    "en": "She bought three of them."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "q": "Tu as des frères ? — Oui, ＿＿ ai deux.",
+    "options": [
+     "je les",
+     "j'en",
+     "j'y",
+     "je lui"
+    ],
+    "a": 1,
+    "why": "**en** replaces **des frères**."
+   },
+   {
+    "type": "choice",
+    "q": "Tu manges du fromage ? — Non, je ＿＿ mange pas.",
+    "options": [
+     "ne le",
+     "ne lui",
+     "n'en",
+     "n'y"
+    ],
+    "a": 2,
+    "why": "**ne** + **en** + verb + **pas**."
+   },
+   {
+    "type": "choice",
+    "q": "Which is correct?",
+    "options": [
+     "J'en veux trois.",
+     "J'en trois veux.",
+     "Je veux en trois.",
+     "Je en veux trois."
+    ],
+    "a": 0,
+    "why": "**en** before the verb, the number stays."
+   },
+   {
+    "type": "fill",
+    "q": "Il ＿＿ a beaucoup. (He has a lot of them.)",
+    "a": [
+     "en"
+    ],
+    "why": "**en** replaces the noun and keeps the quantity."
+   },
+   {
+    "type": "fill",
+    "q": "Je veux ＿＿ acheter. (I want to buy some.)",
+    "a": [
+     "en"
+    ],
+    "why": "Before the infinitive."
+   },
+   {
+    "type": "order",
+    "q": "Make: There are lots.",
+    "tokens": [
+     "Il",
+     "y",
+     "en",
+     "a",
+     "beaucoup"
+    ],
+    "a": [
+     "Il",
+     "y",
+     "en",
+     "a",
+     "beaucoup"
+    ],
+    "why": "**il y en a**."
+   }
+  ]
+ },
+ {
+  "id": "fr11-comparative",
+  "lesson": 11,
+  "title": "Comparing: plus, moins, aussi",
+  "summary": "plus grand que, moins cher que, aussi rapide que.",
+  "explain": "Compare adjectives with **plus … que** (more), **moins … que** (less) and **aussi … que** (as … as).\n\n- **Paul est plus grand que Marie.**\n- **Ce livre est moins cher que celui-là.**\n- **Elle est aussi gentille que sa sœur.**\n\nIrregular:\n\n| | |\n|---|---|\n| **bon → meilleur** | **Ce gâteau est meilleur que l'autre.** |\n| **bien → mieux** (adverb) | **Il parle mieux que moi.** |\n| **mauvais → pire** | **C'est pire.** |\n\nAdverbs and nouns work too:\n- **Il court plus vite que moi.**\n- **J'ai plus de temps que toi.** / **moins de** / **autant de**.\n\nPronouns after **que**: **moi, toi, lui, elle, nous, vous, eux, elles**: **Il est plus grand que moi.**\n\n**Pitfalls**\n- **plus** is pronounced **plu** before a consonant (*plus grand*) and **pluss** before a vowel or at the end of a phrase (*plus intéressant*, *en plus*).\n- Not *plus bon*: say **meilleur**.\n- **que** becomes **qu'** before a vowel: **plus grand qu'elle**.",
+  "examples": [
+   {
+    "t": "Paul est plus grand que Marie.",
+    "tr": "",
+    "en": "Paul is taller than Marie."
+   },
+   {
+    "t": "Ce livre est moins cher.",
+    "tr": "",
+    "en": "This book is cheaper."
+   },
+   {
+    "t": "Elle est aussi gentille que sa sœur.",
+    "tr": "",
+    "en": "She is as kind as her sister."
+   },
+   {
+    "t": "Ce gâteau est meilleur.",
+    "tr": "",
+    "en": "This cake is better."
+   },
+   {
+    "t": "Il parle mieux que moi.",
+    "tr": "",
+    "en": "He speaks better than me."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "q": "Ce gâteau est ＿＿ que l'autre. (better)",
+    "options": [
+     "meilleur",
+     "mieux",
+     "plus meilleur",
+     "plus bon"
+    ],
+    "a": 0,
+    "why": "**bon → meilleur**."
+   },
+   {
+    "type": "choice",
+    "q": "Il parle ＿＿ que moi. (better, adverb)",
+    "options": [
+     "plus bon",
+     "meilleur",
+     "plus bien",
+     "mieux"
+    ],
+    "a": 3,
+    "why": "**bien → mieux**."
+   },
+   {
+    "type": "choice",
+    "q": "Marie est ＿＿ gentille que Paul. (as kind as)",
+    "options": [
+     "que",
+     "plus",
+     "autant",
+     "aussi"
+    ],
+    "a": 3,
+    "why": "**aussi … que**."
+   },
+   {
+    "type": "fill",
+    "q": "Il est plus grand ＿＿ moi. (than me)",
+    "a": [
+     "que"
+    ],
+    "why": "**plus … que**."
+   },
+   {
+    "type": "fill",
+    "q": "Ce livre est ＿＿ cher. (less expensive)",
+    "a": [
+     "moins"
+    ],
+    "why": "**moins** = less."
+   },
+   {
+    "type": "order",
+    "q": "Make: Paul is taller than Marie.",
+    "tokens": [
+     "Paul",
+     "est",
+     "plus",
+     "grand",
+     "que",
+     "Marie"
+    ],
+    "a": [
+     "Paul",
+     "est",
+     "plus",
+     "grand",
+     "que",
+     "Marie"
+    ],
+    "why": "**plus … que**."
+   }
+  ]
+ },
+ {
+  "id": "fr11-superlative",
+  "lesson": 11,
+  "title": "The superlative: the most",
+  "summary": "le plus grand, la plus belle, le meilleur.",
+  "explain": "The superlative is **le / la / les + plus / moins + adjective**.\n\n- **C'est le plus grand.** (the biggest)\n- **C'est la plus belle ville.** (the most beautiful city)\n- **Ce sont les moins chers.** (the cheapest)\n\nAdd **de** for \"in / of\": **la plus belle ville de France**, **le meilleur restaurant du quartier**.\n\nIrregular:\n- **bon → le meilleur / la meilleure** (the best): **C'est le meilleur.**\n- **bien → le mieux**: **C'est lui qui chante le mieux.**\n\nPosition: an adjective that comes before the noun keeps its place; otherwise it goes after, and the article repeats:\n- **le plus grand garçon**\n- **le garçon le plus grand**\n\n**Pitfalls**\n- **de** (not *dans*) after the superlative: **le plus grand de la classe**.\n- **le meilleur** (adj.) vs **le mieux** (adv.).",
+  "examples": [
+   {
+    "t": "C'est le plus grand.",
+    "tr": "",
+    "en": "It's the biggest."
+   },
+   {
+    "t": "C'est la plus belle ville de France.",
+    "tr": "",
+    "en": "It's the most beautiful city in France."
+   },
+   {
+    "t": "C'est le meilleur restaurant du quartier.",
+    "tr": "",
+    "en": "It's the best restaurant in the neighbourhood."
+   },
+   {
+    "t": "Elle chante le mieux.",
+    "tr": "",
+    "en": "She sings the best."
+   },
+   {
+    "t": "Ce sont les moins chers.",
+    "tr": "",
+    "en": "They are the cheapest."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "q": "C'est ＿＿ plus grande ville. (the biggest, f)",
+    "options": [
+     "le",
+     "la",
+     "les",
+     "une"
+    ],
+    "a": 1,
+    "why": "**ville** is feminine: **la plus grande**."
+   },
+   {
+    "type": "choice",
+    "q": "C'est ＿＿ restaurant de la ville. (the best)",
+    "options": [
+     "le meilleur",
+     "le mieux",
+     "le plus bon",
+     "le plus meilleur"
+    ],
+    "a": 0,
+    "why": "**bon → le meilleur**."
+   },
+   {
+    "type": "choice",
+    "q": "La plus belle ville ＿＿ France.",
+    "options": [
+     "dans",
+     "en",
+     "à",
+     "de"
+    ],
+    "a": 3,
+    "why": "After a superlative: **de**."
+   },
+   {
+    "type": "fill",
+    "q": "C'est elle qui chante ＿＿ mieux. (the best)",
+    "a": [
+     "le"
+    ],
+    "why": "**le mieux** (adverb)."
+   },
+   {
+    "type": "fill",
+    "q": "Ce sont les ＿＿ chers. (the cheapest)",
+    "a": [
+     "moins"
+    ],
+    "why": "**moins** = least."
+   },
+   {
+    "type": "order",
+    "q": "Make: It's the biggest city.",
+    "tokens": [
+     "C'est",
+     "la",
+     "plus",
+     "grande",
+     "ville"
+    ],
+    "a": [
+     "C'est",
+     "la",
+     "plus",
+     "grande",
+     "ville"
+    ],
+    "why": "**la plus grande ville**."
+   }
+  ]
+ },
+ {
+  "id": "fr11-adverbs",
+  "lesson": 11,
+  "title": "Adverbs in -ment",
+  "summary": "Add -ment to the feminine form: lente → lentement.",
+  "explain": "Many adverbs are formed from the **feminine adjective + -ment**.\n\n| adjective (f) | adverb |\n|---|---|\n| lente | **lentement** (slowly) |\n| heureuse | **heureusement** (fortunately) |\n| facile | **facilement** (easily) |\n| sérieuse | **sérieusement** |\n| douce | **doucement** |\n\n- Adjectives ending in a vowel add **-ment** directly: **vrai → vraiment**, **poli → poliment**.\n- **-ent / -ant → -emment / -amment**: **évident → évidemment**, **constant → constamment**.\n- Irregular: **bon → bien**, **mauvais → mal**, **meilleur → mieux**.\n- Useful ones that aren't adverbs of manner: **vite** (fast), **bien, mal, très, trop, assez, beaucoup, peu**.\n\nPosition: after the verb: **Il parle lentement.** In the passé composé, short adverbs go before the participle: **Il a bien mangé.**\n\n**Pitfalls**\n- Don't say *il parle rapide*: say **rapidement** or **vite**.\n- **bien** is the adverb of **bon**: **C'est bon / Il joue bien**.",
+  "examples": [
+   {
+    "t": "Il parle lentement.",
+    "tr": "",
+    "en": "He speaks slowly."
+   },
+   {
+    "t": "Heureusement, il est arrivé.",
+    "tr": "",
+    "en": "Fortunately, he arrived."
+   },
+   {
+    "t": "Elle travaille sérieusement.",
+    "tr": "",
+    "en": "She works seriously."
+   },
+   {
+    "t": "Il court vite.",
+    "tr": "",
+    "en": "He runs fast."
+   },
+   {
+    "t": "Elle a bien mangé.",
+    "tr": "",
+    "en": "She ate well."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "q": "Adverb of **lent** (f. **lente**):",
+    "options": [
+     "lentemment",
+     "lentment",
+     "lentiment",
+     "lentement"
+    ],
+    "a": 3,
+    "why": "**lente + -ment**."
+   },
+   {
+    "type": "choice",
+    "q": "Adverb of **évident**:",
+    "options": [
+     "évidentment",
+     "évidentement",
+     "évidemment",
+     "évidement"
+    ],
+    "a": 2,
+    "why": "**-ent → -emment**."
+   },
+   {
+    "type": "choice",
+    "q": "Adverb of **bon**:",
+    "options": [
+     "mieux",
+     "bonnement",
+     "bien",
+     "bonment"
+    ],
+    "a": 2,
+    "why": "**bon → bien**."
+   },
+   {
+    "type": "fill",
+    "q": "Adverb of **facile**: facile＿＿",
+    "a": [
+     "ment"
+    ],
+    "why": "**facile + ment**."
+   },
+   {
+    "type": "fill",
+    "q": "Il conduit ＿＿. (well)",
+    "a": [
+     "bien"
+    ],
+    "why": "**bien** is the adverb of **bon**."
+   },
+   {
+    "type": "order",
+    "q": "Make: He speaks slowly.",
+    "tokens": [
+     "Il",
+     "parle",
+     "lentement"
+    ],
+    "a": [
+     "Il",
+     "parle",
+     "lentement"
+    ],
+    "why": "The adverb follows the verb."
+   }
+  ]
+ },
+ {
+  "id": "fr11-futur-simple",
+  "lesson": 11,
+  "title": "The simple future",
+  "summary": "Infinitive + -ai, -as, -a, -ons, -ez, -ont.",
+  "explain": "The **futur simple** is formed from the **infinitive** + the endings of **avoir**.\n\n| | parler | finir | prendre |\n|---|---|---|---|\n| je | **parlerai** | **finirai** | **prendrai** |\n| tu | **parleras** | **finiras** | **prendras** |\n| il / elle | **parlera** | **finira** | **prendra** |\n| nous | **parlerons** | **finirons** | **prendrons** |\n| vous | **parlerez** | **finirez** | **prendrez** |\n| ils / elles | **parleront** | **finiront** | **prendront** |\n\n(For **-re** verbs, drop the **e**: **prendre → prendr-**.)\n\nIrregular stems:\n\n| | stem | |\n|---|---|---|\n| **être** | **ser-** | **je serai** |\n| **avoir** | **aur-** | **j'aurai** |\n| **aller** | **ir-** | **j'irai** |\n| **faire** | **fer-** | **je ferai** |\n| **venir** | **viendr-** | **je viendrai** |\n| **pouvoir / vouloir** | **pourr- / voudr-** | **je pourrai / je voudrai** |\n\n**Demain, je partirai à huit heures.** = Tomorrow I will leave at eight.\n\n**Pitfalls**\n- In speech, **aller + infinitive** (lesson 3) is more common than the futur simple.\n- The **r** is always audible before the ending: **je parlerai**.",
+  "examples": [
+   {
+    "t": "Demain, je partirai à huit heures.",
+    "tr": "",
+    "en": "Tomorrow I will leave at eight."
+   },
+   {
+    "t": "Nous irons à Paris l'été prochain.",
+    "tr": "",
+    "en": "We will go to Paris next summer."
+   },
+   {
+    "t": "Il fera beau demain.",
+    "tr": "",
+    "en": "The weather will be nice tomorrow."
+   },
+   {
+    "t": "Tu seras content.",
+    "tr": "",
+    "en": "You will be happy."
+   },
+   {
+    "t": "Elle viendra avec nous.",
+    "tr": "",
+    "en": "She will come with us."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "q": "Demain, je ＿＿ à huit heures. (partir)",
+    "options": [
+     "partirez",
+     "partirai",
+     "partirais",
+     "partis"
+    ],
+    "a": 1,
+    "why": "Infinitive + **-ai**."
+   },
+   {
+    "type": "choice",
+    "q": "Nous ＿＿ à Paris. (aller, futur)",
+    "options": [
+     "irons",
+     "allerons",
+     "vais",
+     "irions"
+    ],
+    "a": 0,
+    "why": "**aller** has the stem **ir-**."
+   },
+   {
+    "type": "choice",
+    "q": "Futur of **être**, **je**:",
+    "options": [
+     "suis",
+     "sera",
+     "étais",
+     "serai"
+    ],
+    "a": 3,
+    "why": "**ser-** + **-ai**."
+   },
+   {
+    "type": "fill",
+    "q": "Il ＿＿ beau demain. (faire, futur)",
+    "a": [
+     "fera"
+    ],
+    "why": "Stem **fer-**."
+   },
+   {
+    "type": "fill",
+    "q": "Elle ＿＿ avec nous. (venir, futur)",
+    "a": [
+     "viendra"
+    ],
+    "why": "Stem **viendr-**."
+   },
+   {
+    "type": "order",
+    "q": "Make: We will go to Paris.",
+    "tokens": [
+     "Nous",
+     "irons",
+     "à",
+     "Paris"
+    ],
+    "a": [
+     "Nous",
+     "irons",
+     "à",
+     "Paris"
+    ],
+    "why": "**irons**."
+   }
+  ]
+ }
+]
