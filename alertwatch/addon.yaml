@@ -6,7 +6,7 @@ icon: siren            # a name from web/app/components/icon-paths.ts in the cor
 order: 15              # where its tab sits among the add-on tabs
 author: MaxJC0
 license: AGPL-3.0
-version: 0.1.0
+version: 0.1.1
 desc: "When a host alert opens, Claude looks into it read-only and leaves a fix with undo steps you can run with one tap."
 routes: [/alerts]
 home: true             # web/app/components/HomeAlertwatch.global.vue = its card in Home's Sections
