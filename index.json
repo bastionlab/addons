@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": 1795916100,
+  "updated": 1795916200,
   "addons": [
     {
       "id": "ai",
@@ -151,7 +151,7 @@
       "id": "dev",
       "name": "Dev",
       "icon": "dev",
-      "version": "1.2.3",
+      "version": "1.2.4",
       "author": "MaxJC0",
       "desc": "Dev boxes as LXCs: projects, previews + public share links, git/GitHub, Claude Code and /ship lanes, web terminals.",
       "routes": [
