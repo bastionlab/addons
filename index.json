@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": 1795916200,
+  "updated": 1795916781,
   "addons": [
     {
       "id": "ai",
@@ -250,6 +250,23 @@
       ],
       "license": "AGPL-3.0",
       "path": "kanji"
+    },
+    {
+      "id": "languages",
+      "name": "Languages",
+      "icon": "languages",
+      "version": "2.2.0",
+      "author": "MaxJC0",
+      "desc": "Japanese kana, kanji, Genki vocabulary and grammar, plus Eastern Armenian and Russian (alphabet with a trace pad, about 500 words each, grammar, spoken examples) and French (about 600 words, grammar, typed answers that forgive accents), with Anki-style daily reviews; more languages planned.",
+      "routes": [
+        "/languages",
+        "/kanji",
+        "/armenian",
+        "/russian",
+        "/french"
+      ],
+      "license": "AGPL-3.0",
+      "path": "languages"
     },
     {
       "id": "learn",
