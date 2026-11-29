@@ -1,0 +1,14 @@
+# one add-on: this file is what the Add-ons page and the marketplace show
+id: puzzles
+name: Puzzles
+label: Puzzles
+icon: grid             # a name from web/app/components/Icon.vue in the core
+order: 50              # where its tab sits among the add-on tabs
+author: MaxJC0
+license: MIT           # SPDX id of this add-on's license; the core's AGPL-3.0 does not cover add-ons
+version: 0.2.0         # bump on every release; installs see "update to vX" when this is higher than theirs
+desc: "Daily puzzles, quizzes and country games, the same puzzle for everyone each day. Solving earns coins (more with a streak) that buy hints; streaks and an archive."
+routes: [/puzzles]
+needs: []
+depends_on: []
+# web/ is a Nuxt layer; results live in /var/lib/dash/puzzles.db in the dashboard CT, puzzles are generated in the page from game id + day
