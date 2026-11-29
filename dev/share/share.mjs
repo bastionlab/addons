@@ -13,6 +13,8 @@ const FILE = `${DIR}/links.json`
 const PUBLIC_PORT = 3100, CTL_PORT = 3101
 const COOKIE = 'bastion_share'
 const SESSION_MS = 12 * 3600e3 // a visit lasts at most this long (or until the link ends), then open the link again
+const APP_TARGET = 'app:puzzles' // a link to one add-on page of the dashboard itself (not a dev box), see appProxy()
+const APP_PORTS = [3000, 3001] // the app, then its standby instance
 const TARGET_RE = /^192\.168\.\d{1,3}\.\d{1,3}:\d{2,5}$|^10\.\d{1,3}\.\d{1,3}\.\d{1,3}:\d{2,5}$/
 
 fs.mkdirSync(DIR, { recursive: true, mode: 0o700 })
@@ -68,6 +70,82 @@ function headersFor(req, l) {
   if (req.headers.host) h['x-forwarded-host'] = req.headers.host
   if (h.origin) h.origin = `http://${l.target}`
   return h
+}
+
+// --- app links: the dashboard's own Puzzles page, for people outside the tailnet. Only an allow-list of paths goes
+// through; the app is told it is a share visit by a secret header (x-dash-share = the key in /etc/dash-share/app.env,
+// which the app reads too) and then answers only the puzzle routes. Everything the visitor sends about identity is dropped.
+function appKey() {
+  let txt = ''
+  try { txt = fs.readFileSync(process.env.DASH_SHARE_APP_ENV || '/etc/dash-share/app.env', 'utf8') } catch {}
+  const k = (txt.match(/^DASH_SHARE_APP_KEY=(.*)$/m)?.[1] || '').trim().replace(/^["']|["']$/g, '')
+  return k.length >= 32 ? k : ''
+}
+const APP_PREFIXES = ['/_nuxt/', '/puzzles-flags/', '/fonts/', '/app-icons/', '/pwa/']
+function appAllowed(method, path) {
+  if (method !== 'GET' && method !== 'HEAD' && method !== 'POST') return false
+  const read = method !== 'POST'
+  if (path === '/api/puzzles' || path.startsWith('/api/puzzles/')) return true
+  if (!read) return false
+  if (path === '/puzzles' || path === '/manifest.webmanifest' || path === '/api/auth/status' || path === '/api/locale') return true
+  return APP_PREFIXES.some(p => path.startsWith(p) && path.length > p.length)
+}
+// writes through an app link: at most 30 a minute per visit (session), so a link can't be used to hammer the puzzle database
+const posts = new Map()
+function postLimited(sid) {
+  const now = Date.now()
+  const a = (posts.get(sid) || []).filter(t => now - t < 60e3)
+  a.push(now)
+  posts.set(sid, a)
+  if (posts.size > 5000) for (const [k, v] of posts) if (!v.some(t => now - t < 60e3)) posts.delete(k)
+  return a.length > 30
+}
+function appProxy(req, res, l) {
+  const key = appKey()
+  if (!key) return page(res, 502, 'Unavailable', 'Sharing is not set up right now. Try again in a bit.')
+  const url = req.url || '/'
+  const q = url.indexOf('?')
+  const path = q < 0 ? url : url.slice(0, q)
+  if (/\.\.|\\|\/\/|%2e|%2f|%5c|%00/i.test(path) || !path.startsWith('/')) return page(res, 404, 'Nothing here', 'This page is not part of the shared link.')
+  if (path === '/') { res.writeHead(302, { location: '/puzzles', 'cache-control': 'no-store' }); return res.end() }
+  if (!appAllowed(req.method, path)) return page(res, 404, 'Nothing here', 'This page is not part of the shared link.')
+  if (req.method === 'POST' && postLimited(cookieOf(req) || '')) {
+    res.writeHead(429, { 'content-type': 'application/json', 'retry-after': '60', 'cache-control': 'no-store', 'x-robots-tag': 'noindex' })
+    return res.end('{"error":"too many requests"}')
+  }
+  const ip = String(req.headers['x-forwarded-for'] || '').split(',')[0].trim() || req.socket.remoteAddress || '0.0.0.0'
+  const h = {}
+  for (const [k, v] of Object.entries(req.headers)) {
+    if (/^(cookie$|tailscale-|x-forwarded-|forwarded$|x-real-ip$|x-dash-|host$|connection$|content-length$|transfer-encoding$)/i.test(k)) continue
+    h[k] = v
+  }
+  h['x-forwarded-for'] = ip
+  if (req.headers.host) h['x-forwarded-host'] = req.headers.host
+  h['x-forwarded-proto'] = 'https'
+  h['x-dash-share'] = key
+  const chunks = []
+  let size = 0
+  req.on('data', (d) => { size += d.length; if (size > 1e6) req.destroy(); else chunks.push(d) })
+  req.on('end', () => {
+    const buf = Buffer.concat(chunks)
+    const out = { ...h }
+    if (buf.length) out['content-length'] = buf.length
+    const attempt = (i) => {
+      const up = http.request({ host: '127.0.0.1', port: APP_PORTS[i], method: req.method, path: url, headers: { ...out, host: `127.0.0.1:${APP_PORTS[i]}` } }, (r) => {
+        const oh = { ...r.headers }
+        delete oh['set-cookie']
+        oh['x-robots-tag'] = 'noindex'
+        res.writeHead(r.statusCode || 502, oh)
+        r.pipe(res)
+      })
+      up.on('error', () => {
+        if (!res.headersSent && i + 1 < APP_PORTS.length) return attempt(i + 1)
+        res.headersSent ? res.destroy() : page(res, 502, `${l.label} is not running`, 'The app is restarting. Try again in a bit.')
+      })
+      up.end(buf)
+    }
+    attempt(0)
+  })
 }
 
 // --- shared files: the agent (host) streams them. This process holds only a narrow token that opens GET /files/pub
@@ -127,6 +205,7 @@ const pub = http.createServer((req, res) => {
   if (f && (req.method === 'GET' || req.method === 'HEAD')) return sendFile(req, res, f[1], new URLSearchParams(f[2] || '').get('dl') === '1')
   const l = linkFor(req)
   if (!l) return page(res, 404, 'Nothing here', 'Open the link you were sent to see the project.')
+  if (l.target === APP_TARGET) return appProxy(req, res, l)
   const [host, port] = l.target.split(':')
   const up = http.request({ host, port: +port, method: req.method, path: url, headers: headersFor(req, l) }, (r) => {
     const h = { ...r.headers }
@@ -141,7 +220,7 @@ const pub = http.createServer((req, res) => {
 
 pub.on('upgrade', (req, sock, head) => {
   const l = linkFor(req)
-  if (!l) return sock.destroy()
+  if (!l || l.target === APP_TARGET) return sock.destroy()
   const [host, port] = l.target.split(':')
   const up = net.connect(+port, host, () => {
     const h = headersFor(req, l)
@@ -182,7 +261,7 @@ http.createServer(async (req, res) => {
     if (req.method !== 'POST') return send(res, 404, { error: 'not found' })
     const b = await body(req)
     if (req.url === '/links') {
-      if (!TARGET_RE.test(String(b.target))) return send(res, 400, { error: 'bad target' })
+      if (b.target !== APP_TARGET && !TARGET_RE.test(String(b.target))) return send(res, 400, { error: 'bad target' })
       const ttl = Number(b.ttl) || 0
       const l = {
         id: crypto.randomBytes(6).toString('hex'), token: crypto.randomBytes(24).toString('base64url'),

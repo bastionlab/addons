@@ -14,6 +14,12 @@ pct exec "$DASH" -- sh -c 'getent group dash-share >/dev/null || groupadd --syst
   id dash-share >/dev/null 2>&1 || useradd --system --no-create-home --shell /usr/sbin/nologin -g dash-share dash-share
   mkdir -p /opt/dash-share /var/lib/dash-share /etc/dash-share && chown -R dash-share:dash-share /var/lib/dash-share && chmod 700 /var/lib/dash-share
   chgrp dash-share /etc/dash-share && chmod 750 /etc/dash-share; [ ! -e /etc/dash-share/agent.env ] || chgrp dash-share /etc/dash-share/agent.env'
+# app links (Puzzles for people outside the tailnet): a key shared by dash-share and the app, kept once; systemd hands it to the app as DASH_SHARE_APP_KEY
+pct exec "$DASH" -- sh -c '[ -s /etc/dash-share/app.env ] || { umask 027; printf "DASH_SHARE_APP_KEY=%s\n" "$(head -c32 /dev/urandom | base64 | tr "+/" "-_" | tr -d "=\n")" > /etc/dash-share/app.env; }
+  chown root:dash-share /etc/dash-share/app.env; chmod 640 /etc/dash-share/app.env
+  for u in dash dash-b; do mkdir -p /etc/systemd/system/$u.service.d
+    [ -e /etc/systemd/system/$u.service.d/50-share.conf ] || printf "[Service]\n# share-link key (written next to dash-share; the app only reads it, see utils/auth.ts fromShare)\nEnvironmentFile=-/etc/dash-share/app.env\n" > /etc/systemd/system/$u.service.d/50-share.conf
+  done; systemctl daemon-reload'
 pct push "$DASH" "$HERE/share/share.mjs" /opt/dash-share/share.mjs
 pct push "$DASH" "$HERE/share/dash-share.service" /etc/systemd/system/dash-share.service
 pct exec "$DASH" -- sh -c 'systemctl daemon-reload && systemctl enable -q dash-share && systemctl restart dash-share' && echo "   dash-share → CT $DASH"
