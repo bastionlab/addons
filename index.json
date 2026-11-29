@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": 1795916033,
+  "updated": 1795916100,
   "addons": [
     {
       "id": "ai",
@@ -64,6 +64,19 @@
       ],
       "license": "AGPL-3.0",
       "path": "briefing"
+    },
+    {
+      "id": "calendar",
+      "name": "Calendar",
+      "icon": "calendar",
+      "version": "0.2.1",
+      "author": "MaxJC0",
+      "desc": "Google Calendar for every connected Google account: week, month, day and agenda views, create, edit and delete events, repeating events and Google's colours.",
+      "routes": [
+        "/calendar"
+      ],
+      "license": "AGPL-3.0",
+      "path": "calendar"
     },
     {
       "id": "chat",
