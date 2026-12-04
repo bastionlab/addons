@@ -1,0 +1,19 @@
+# one add-on: this file is what the Add-ons page (and later the marketplace index) shows
+id: study
+name: Study
+icon: graduation-cap
+order: 20
+author: MaxJC0
+license: AGPL-3.0
+version: 0.1.0
+desc: "Your TU Berlin ISIS courses synced to your own server: materials, deadlines, and a teacher chat per course that knows the course."
+routes: [/study]
+home: false
+needs: []
+depends_on: [chat]
+settings:
+  - { key: tu_user, label: "TU Berlin username", type: text, default: "" }
+  - { key: tu_pass, label: "TU Berlin password", secret: true, help: "Only stored on this server and only sent to TU Berlin's login servers" }
+  - { key: sync_hours, label: "Sync every (hours, 0 = off)", type: number, default: 3, min: 0, max: 48 }
+  - { key: max_file_mb, label: "Skip files larger than (MB)", type: number, default: 100, min: 1, max: 2000 }
+  - { key: semester, label: "Semester to sync", type: text, default: "auto", help: "auto = the current semester, or e.g. WS2026 (winter 2026/27), SS2026, all. Pinned courses always sync." }
