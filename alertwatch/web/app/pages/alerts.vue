@@ -20,7 +20,11 @@ const when = (ts: number) => fmtDate(ts, { day: 'numeric', month: 'short', hour:
 const canExec = (e: any) => !!e.run?.done && !e.run.allok && !e.run.executed && !!data.value?.chat
 /** what is shown under the message: Claude's line, or that it is still looking */
 const note = (e: any) => {
-  if (!e.run) return e.closed == null ? t('alertwatch.investigating') : ''
+  if (!e.run) {
+    if (e.closed != null) return ''
+    if (e.offline) return t('alertwatch.offline')
+    return data.value?.on === false ? t('alertwatch.notInvestigated') : t('alertwatch.investigating')
+  }
   if (!e.run.done) return t('alertwatch.investigating')
   return e.run.allok ? t('alertwatch.cleared', { why: e.run.cause || '' }) : e.run.cause || ''
 }

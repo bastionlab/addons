@@ -44,7 +44,7 @@ function promptFor(entries: AlertEntry[]) {
 }
 
 /** start one read-only plan turn for these alerts and log it in the Alerts chat. Returns the run, or null when a turn is still going */
-export async function investigateAlerts(entries: AlertEntry[], _force = false): Promise<AlertRun | null> {
+export async function investigateAlerts(entries: AlertEntry[]): Promise<AlertRun | null> {
   if (!entries.length) return null
   const cfg = await addonSettings('alertwatch')
   const model = ['sonnet', 'opus', 'haiku'].includes(cfg.model) ? cfg.model : 'sonnet'
@@ -74,6 +74,9 @@ export async function investigateAlerts(entries: AlertEntry[], _force = false): 
   return run
 }
 
+/** a backup alert that is only stale because the host was powered off at the scheduled backup time (agent: backup_missed_offline) */
+export const sleptThrough = (e: AlertEntry, missed?: number | null) => !!missed && e.key.startsWith('backup') && e.at >= missed
+
 let ticking = false
 /** once a minute (plugins/alertwatch.ts): one run for everything that opened and was not looked at yet */
 export async function tickAlertwatch() {
@@ -84,10 +87,10 @@ export async function tickAlertwatch() {
     if (cfg.on === false) return
     const cooldown = Math.min(168, Math.max(1, Number(cfg.cooldown) || 12)) * 3_600_000
     const now = Date.now()
-    const st = await agent<{ log?: AlertEntry[] }>('/alertwatch/state')
+    const st = await agent<{ log?: AlertEntry[], backup_missed_offline?: number | null }>('/alertwatch/state')
     const last = load().lastByKey
-    // a closed alert recovered on its own: never investigated
-    const fresh = (st.log ?? []).filter(e => e && e.closed == null && e.at * 1000 >= now - WINDOW && !(last[e.key] > now - cooldown))
+    // a closed alert recovered on its own: never investigated; nor is a stale backup the host simply slept through
+    const fresh = (st.log ?? []).filter(e => e && e.closed == null && e.at * 1000 >= now - WINDOW && !(last[e.key] > now - cooldown) && !sleptThrough(e, st.backup_missed_offline))
     if (fresh.length) await investigateAlerts(fresh)
   } catch (e: any) {
     console.warn(`[alertwatch] tick: ${e?.message}`)
@@ -98,7 +101,7 @@ export async function tickAlertwatch() {
 export async function alertwatchView() {
   const s = load()
   const cfg = await addonSettings('alertwatch')
-  const st = await agent<{ checked: number | null, log: AlertEntry[] }>('/alertwatch/state')
+  const st = await agent<{ checked: number | null, log: AlertEntry[], backup_missed_offline?: number | null }>('/alertwatch/state')
   const log = Array.isArray(st.log) ? st.log : []
   const latest = (key: string) => [...s.runs].reverse().find(r => r.keys.includes(key))
   const ids = [...new Set(log.map(e => latest(e.key)?.turn).filter(Boolean))] as string[]
@@ -106,7 +109,7 @@ export async function alertwatchView() {
   const chat = s.chat ? chatById(s.chat) : null
   const withRun = (e: AlertEntry) => {
     const run = latest(e.key)
-    if (!run) return { ...e, run: null }
+    if (!run) return { ...e, run: null, offline: sleptThrough(e, st.backup_missed_offline) }
     const r = res[run.turn] ?? {}
     const executed = !!(chat as any)?.turns?.find((t: any) => t.ct === run.turn)?.executed
     return { ...e, run: { turn: run.turn, at: run.at, done: !!r.done, cause: r.cause ?? null, allok: !!r.allok, executed } }

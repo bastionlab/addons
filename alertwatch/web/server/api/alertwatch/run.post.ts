@@ -7,7 +7,7 @@ export default defineEventHandler(async (event) => {
   const st = await upstream<{ log?: any[] }>('agent', agentUrl, agentToken, '/alertwatch/state', 30_000)
   const entry = (st.log ?? []).find((e: any) => e.key === key && e.closed == null)
   if (!entry) throw createError({ statusCode: 404, statusMessage: 'that alert is not open' })
-  const run = await investigateAlerts([entry], true)
+  const run = await investigateAlerts([entry])
   if (!run) throw createError({ statusCode: 409, statusMessage: 'an investigation is still running' })
   return { ok: true, turn: run.turn }
 })
