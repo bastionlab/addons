@@ -14,16 +14,22 @@ onUnmounted(() => clearInterval(timer))
 
 const item = computed(() => data.value?.open?.[0] ?? null)
 const run = computed(() => item.value?.run ?? null)
-const investigating = computed(() => !!item.value && !run.value?.done)
+// a run going now, or one still due (not when the watch is off or the host just slept through the backup)
+const investigating = computed(() => !!item.value && (run.value ? !run.value.done : !item.value.offline && data.value?.on !== false))
 const tone = computed(() => (!item.value ? 'ok' : investigating.value ? 'warn' : 'bad'))
 const line = computed(() => {
   if (error.value && !data.value) return t('alertwatch.error')
   if (!data.value) return ''
   if (!item.value) return data.value.quietSince ? t('alertwatch.quietSince', { time: fmtDate(data.value.quietSince, { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) }) : t('alertwatch.quietNow')
   if (investigating.value) return alertPlain(item.value.msg)
-  return run.value.cause || alertPlain(item.value.msg)
+  return run.value?.cause || alertPlain(item.value.msg)
 })
-const sub = computed(() => (item.value ? (investigating.value ? t('alertwatch.investigating') : ago(item.value.at)) : ''))
+const sub = computed(() => {
+  if (!item.value) return ''
+  if (investigating.value) return t('alertwatch.investigating')
+  if (!run.value) return item.value.offline ? t('alertwatch.offline') : t('alertwatch.notInvestigated')
+  return ago(item.value.at)
+})
 const canExec = computed(() => !!run.value?.done && !run.value.allok && !run.value.executed && !!data.value?.chat)
 const tall = computed(() => box.value.h >= 2 && size.value === 'l')
 </script>

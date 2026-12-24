@@ -8,6 +8,8 @@
     "quietNow": "All quiet",
     "lastCheck": "Last check {time}",
     "investigating": "Investigating…",
+    "notInvestigated": "Not investigated (the watch is off)",
+    "offline": "The host was off at the backup time; the next backup clears it",
     "cleared": "Cleared by itself: {why}",
     "closed": "Closed",
     "openChat": "Open chat",
